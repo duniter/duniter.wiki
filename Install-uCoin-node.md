@@ -28,12 +28,7 @@ You can check installed version by using:
 $ ucoind --version
 0.10.x
 ```
-### 2. Configure and synchronize your node
-```bash
-ucoind bootstrap metab.ucoin.io 9201
-```
-Good! We have downloaded & applied an existing blockchain on our node.
-
+### 2. Configure
 As a first installation, you only need to make a basic configuration. Here is how:
 ```bash
 $ ucoind wizard basic
@@ -80,11 +75,17 @@ $ ucoind wizard pow
 ```
 Here, if you do not want to participate to the writing of the blockchain, just answer "No" to the first question. Otherwise, you will be asked for a delay to wait before computing next block. I suggest value 1200 here. You can put whatever value you want, this is for computation (CPU) saving purposes. This value is in seconds.
 
-### 3. Start your node
+### 3.Synchronize your node
+```bash
+ucoind bootstrap metab.ucoin.io 9201
+```
+Good! We have downloaded & applied an existing blockchain on our node.
+
+### 4. Start your node
 ```bash
 ucoind start
 ```
-### 4. Enjoy!
+### 5. Enjoy!
 
 There we are! You should have your node either computing next block, or just waiting for new data.
 
