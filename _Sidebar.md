@@ -1,7 +1,7 @@
 #### Installations
 
 * [Install ucoin node](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node)
-* [Install cutecoin client](https://github.com/ucoin-io/ucoin/wiki/install-cutecoin)
+* [Install cutecoin client](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-install)
 
 #### Currencies
 
