@@ -1,1 +1,3 @@
 cgeek will cut and paste the forum tutorial here...
+
+http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143
