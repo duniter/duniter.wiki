@@ -1,13 +1,8 @@
-#### Installations
+#### Installation
 
 * [Install ucoin node](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node)
-* [Install cutecoin client](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-install)
-
-#### Currencies
-
-* [Join Meta Brouzouf](http://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency)
 
 #### Clients
 
-* [Cutecoin](https://github.com/ucoin-io/ucoin/wiki/Cutecoin-Wiki)
+* [Cutecoin](https://github.com/ucoin-io/cutecoin/wiki)
 * Android client (coming soon)
