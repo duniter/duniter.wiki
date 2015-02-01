@@ -7,6 +7,7 @@ Apply to version 0.5+
 
     sudo apt-get install python3-pyqt5
     sudo apt-get remove python3-pip # only if it is already installed...
+
     # get latest version of pip3 to work with latest version of requests...
     wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
     sudo python3 get-pip.py
