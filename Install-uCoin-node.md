@@ -6,10 +6,13 @@ How to install your own instance of uCoin to either:
 Let's go!
 
 ### Requirement
-
+* A server
 * A GNU/Linux distribution
-* node.js + npm installed
-* MongoDB:
+* [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
+```bash
+sudo [package manager] (apt-get) install nodejs npm
+```
+* MongoDB installed:
 ```bash
 sudo [package manager] (apt-get) install mongodb
 ```
