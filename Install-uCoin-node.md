@@ -168,6 +168,11 @@ $ sudo npm install -g forever
 ```bash
 $ forever start /usr/bin/ucoind start
 ```
+or change "/usr/.../ucoind" watching where is with : 
+
+```bash
+$ which ucoind
+```
 
 ##### List your forever processes
 
