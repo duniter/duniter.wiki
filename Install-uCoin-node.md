@@ -234,7 +234,14 @@ Here, if you do not want to participate to the writing of the blockchain, just a
 You can limit CPU use with the command:
 
 ```bash
-ucoind --cpu 0.8
+ucoind config --cpu 0.8
+```
+
+then restart your node (for example with `forever restart 0`), and `--cpu` option will be taken into account. You can be sure of it by inspecting your logs:
+
+```bash
+forever logs 0 | grep zeros
+[...] [INFO] blockchain - Generating proof-of-work with 4 leading zeros... (CPU usage set to 80%)
 ```
 
 uCoin will use 80% of CPU.
