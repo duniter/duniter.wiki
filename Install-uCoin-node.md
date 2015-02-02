@@ -10,11 +10,12 @@ Let's go!
 * A GNU/Linux distribution
 * [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
 ```bash
-sudo [package manager] (apt-get) install nodejs npm
+sudo apt-get install nodejs nodejs-legacy npm
+sudo npm install -g npm
 ```
 * MongoDB installed:
 ```bash
-sudo [package manager] (apt-get) install mongodb
+sudo apt-get install mongodb
 ```
 
 ### 1. Installing uCoin
