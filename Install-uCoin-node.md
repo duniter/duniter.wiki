@@ -1,24 +1,29 @@
-How to install your own instance of uCoin to either:
+## Goal of this document
 
-* Participate to the writing of the blockchain
-* Just have a local passive node for mirroring
+This document is a little guide to install & deploy your own uCoin instance to either:
 
-Let's go!
+* Participate writing the blockchain (you need to be a member)
+* Have a mirroring node
 
 ## 1. Requirements
 * A server
-* A GNU/Linux distribution
+* A GNU/Linux distribution (this document assumes Ubuntu 14.04 LTS 64 bits)
 * [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
 ```bash
-sudo apt-get install nodejs nodejs-legacy npm
-sudo npm install -g npm
+sudo apt-get install nodejs nodejs-legacy npm && sudo npm install -g npm
 ```
 
-Your node version should be 0.10.x, check it using:
+You can check your installation by comparing the versions:
 
 ```bash
 $ node --version
 v0.10.25
+
+$ npm --version
+2.9.0
+
+$ node-gyp --version
+v0.10.10
 ```
 
 ## 2. Installing uCoin
@@ -36,14 +41,16 @@ $ ucoind --version
 
 ### Config & sync
 
-First of all, run this command to configure your node and sync with blockchain of `metab.ucoin.io` node:
+First of all, run this command to configure your node and sync with the blockchain hosted by `metab.ucoin.io` node:
 ```bash
 ucoind init metab.ucoin.io 9201
 ```
 
-You will be asked some questions, and then sync with an existing node. If your configuration meets the default, you have only to answer 1 question. Otherwise, you will have more. Below is a description of those steps, if you need it.
+You will be asked some questions to configure your node. If your configuration meets the default, you have only to answer 1 question about your node's key. Otherwise, you will have more (network, notably). You can find details of this configuration steps in next section, if you need it.
 
-Once the process is over, you just need to start it:
+Once the configuration process is over, uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
+
+Once sync is over, you just need to start your node to join the network:
 
 ```bash
 $ ucoind start
@@ -54,8 +61,6 @@ Your node should then be autonomous and will try to contact other peers if it fi
 > Note: You can use this command even you already have an existing uCoin database of uCoin v0.11+. In such case, previous data will be completely removed, but **not the configuration** (config will be kept).
 
 ### Detailed procedure
-
-If you need it, you will find below more details about each step of the `init` command.
 
 #### Configure your key
 
