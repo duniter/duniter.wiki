@@ -1,5 +1,9 @@
 # With NPM
 
+First, if you use PM2, stop your node:
+
+    $ pm2 stop ucoind
+
 Simply run:
 
     $ sudo npm install -g ucoin
