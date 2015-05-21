@@ -56,3 +56,17 @@ Since you are using PM2, you can simply restart your node with:
     ├──────────┼────┼──────┼───────┼────────┼─────────┼────────┼──────────────┼──────────┤
     │ ucoind   │ 8  │ fork │ 26103 │ online │ 2       │ 0s     │ 11.715 MB    │ disabled │
     └──────────┴────┴──────┴───────┴────────┴─────────┴────────┴──────────────┴──────────┘
+
+# Pro tips
+
+## Change configuration at any moment
+
+No matter when, you can launch `config̀  command of uCoin to change some parameters. All you need is to restart your node once config is saved for your node to reload new parameters.
+
+For example, if we want the node not to use 100% of CPU power but only 60%, we could do:
+
+    $ ucoind config --cpu 0.6
+
+And then reload parameters by restarting uCoin:
+
+    $ pm2 restart ucoind
