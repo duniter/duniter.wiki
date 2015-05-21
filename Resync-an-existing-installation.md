@@ -1,6 +1,6 @@
 # First: update your uCoin software!
 
-    $ npm install -g ucoind
+    $ npm install -g ucoin
 
 And then check your version
 
