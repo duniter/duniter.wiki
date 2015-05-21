@@ -61,7 +61,7 @@ Since you are using PM2, you can simply restart your node with:
 
 ## Change configuration at any moment
 
-No matter when, you can launch `config̀  command of uCoin to change some parameters. All you need is to restart your node once config is saved for your node to reload new parameters.
+No matter when, you can launch `config` command of uCoin to change some parameters. All you need is to restart your node once config is saved for your node to reload new parameters.
 
 For example, if we want the node not to use 100% of CPU power but only 60%, we could do:
 
