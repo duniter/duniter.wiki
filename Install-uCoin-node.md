@@ -43,12 +43,19 @@ $ ucoind --version
 
 First of all, run this command to configure your node and sync with the blockchain hosted by `metab.ucoin.io` node:
 ```bash
-ucoind init metab.ucoin.io 9201
+ucoind init
 ```
 
 You will be asked some questions to configure your node. If your configuration meets the default, you have only to answer 1 question about your node's key. Otherwise, you will have more (network, notably). You can find details of this configuration steps in next section, if you need it.
 
-Once the configuration process is over, uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
+Once the configuration process is over, start to synchronize with another node:
+
+
+```bash
+ucoind sync metab.ucoin.io 9201
+```
+
+uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
 
 Once sync is over, you just need to start your node to join the network:
 
