@@ -88,6 +88,12 @@ In the other case, you have to answer `Y` and will be asked for your personal ke
 
 #### Network configuration
 
+> !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+> **!!! Be careful : this section is going to be updated soon ! The network configuration procedure has changed. !!!**
+
+> !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
 If you have this message:
 
 ```bash
