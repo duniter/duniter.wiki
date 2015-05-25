@@ -40,11 +40,11 @@ You can reset your data using:
     $ ucoind reset data
     [2015-05-21 00:00:16.044] [WARN] ucoind - Data successfuly reseted.
 
-## Initialize your node again
+## Synchronize your node again
 
-Just like in [Install uCoin node tutorial](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node#3-initializing-your-node), you can initialize your node using:
+Just like in [Install uCoin node tutorial](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node#3-initializing-your-node), you can synchronize your node using:
 
-    $ ucoind init metab.ucoin.io 9201
+    $ ucoind sync metab.ucoin.io 9201
 
 ## Restart your node
 
