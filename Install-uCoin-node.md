@@ -7,7 +7,7 @@ This document is a little guide to install & deploy your own uCoin instance to e
 
 ## 1. Requirements
 * A server
-* A GNU/Linux distribution (this document assumes Ubuntu 14.04 LTS 64 bits)
+* A GNU/Linux distribution (only Ubuntu 14.04+ and Debian 8 is currently working)
 * [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
 ```bash
 sudo apt-get install nodejs nodejs-legacy npm && sudo npm install -g npm
