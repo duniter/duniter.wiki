@@ -59,6 +59,24 @@ Since you are using PM2, you can simply restart your node with:
 
 # Pro tips
 
+## Fast synchronization
+
+By default, `sync` will operate with branch mechanism and also *strongly check* every single block it receives.
+
+You may want to withdraw such mechanisms during your synchronization, for example because you trust the node you are synchronizing from, thus do not need to check every block and accept to loose branching during the time of a long-run sync.
+
+To disable block checking, use `--nocautious` option:
+
+    $ ucoind sync twiced.fr 9201 --nocautious
+
+To disable branching, use `--nofork` option:
+
+    $ ucoind sync twiced.fr 9201 --nofork
+
+You can combine these:
+
+    $ ucoind sync twiced.fr 9201 --nocautious --nofork
+
 ## Change configuration at any moment
 
 No matter when, you can launch `config` command of uCoin to change some parameters. All you need is to restart your node once config is saved for your node to reload new parameters.
