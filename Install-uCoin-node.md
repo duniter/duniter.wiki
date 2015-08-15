@@ -52,7 +52,7 @@ Once the configuration process is over, start to synchronize with another node:
 
 
 ```bash
-ucoind sync metab.ucoin.io 9201
+ucoind sync metab.ucoin.io 9201 --nofork
 ```
 
 uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
