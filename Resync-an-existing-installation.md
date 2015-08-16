@@ -69,6 +69,8 @@ To disable block checking, use `--nocautious` option:
 
     $ ucoind sync twiced.fr 9201 --nocautious
 
+### Incoming feature (v0.12.x)
+
 To disable branching, use `--nofork` option:
 
     $ ucoind sync twiced.fr 9201 --nofork
