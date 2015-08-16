@@ -52,10 +52,19 @@ Once the configuration process is over, start to synchronize with another node:
 
 
 ```bash
-ucoind sync metab.ucoin.io 9201 --nofork
+ucoind sync metab.ucoin.io 9201
 ```
 
 uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
+
+> Tip: the sync process may be very long, taking one or several hours. To speed it up, you could launch it with the `--nocautious` option which blindly apply blocks without checking them against the rules:
+
+
+> ```bash
+> ucoind sync metab.ucoin.io 9201 --nocautious
+> ```
+
+> Note that you should use this option only if you trust the node you are synchronizing from or if you don't really care about applying incoherent/invalid blocks.
 
 Once sync is over, you just need to start your node to join the network:
 
