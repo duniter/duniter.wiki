@@ -22,7 +22,7 @@ ucoind gen-next --show --check
 ```
 
 ### Launch the money
-* With ucoind running within pm2:
+* With ucoind running within pm2, launch generation of blocks:
 ```bash
 ucoind gen-next [global_ip_address] [port] [PoW number of zero]
 ```
