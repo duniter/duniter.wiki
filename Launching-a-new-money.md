@@ -4,7 +4,7 @@
 ### Set money parameters
 To launch a new money you need to set parameters:
 * `currency`: "currency_name", in lowercase
-* `c`: 0.007376575, monetary mass growth per year
+* `c`: 0.007376575, % monetary mass growth per year
 * `dt`: 2629800, time interval between two UD creation in second
 * `ud0`: 100, initial UD value
 * `stepMax`: 3, distance between all members?
