@@ -28,4 +28,4 @@ ucoind gen-next --show --check
 ```bash
 ucoind gen-next [global_ip_address] [port] [PoW number of zero]
 ```
-Look at http://[global_ip_address]:[port]/blockchain/current if there things displayed. That mean the money is well launched.
+Look at [http://[global_ip_address]:[port]/blockchain/current](http://[global_ip_address]:[port]/blockchain/current) if there things displayed. That mean the money is well launched.
