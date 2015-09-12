@@ -1,5 +1,3 @@
-# How launching a new money
-
 ### Install uCoin node
 [Install uCoin node](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node)
 
