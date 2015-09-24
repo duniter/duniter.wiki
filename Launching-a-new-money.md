@@ -2,7 +2,7 @@
 [Install uCoin node](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node)
 
 ### Set money parameters
-To launch a new money you need to set parameters:
+To launch a new money you need to set parameters. For this you can edit the file `~/.config/ucoin/ucoin_default/conf.json`.
 * `currency`: "currency_name", in lowercase
 * `c`: 0.007376575, % monetary mass growth per year
 * `dt`: 2629800, time interval between two UD creation in second
