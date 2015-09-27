@@ -35,3 +35,14 @@ Here is a schema summarizing it. I hope it will help you to understand the idea!
 In this schema, I represented the 3 blocks of first diagram (B3, B4, B5_a) as a folder. So we have folders B3, B4 and B5_a. When uCoin receives a block B6, it will check if the B6 is based upon B5_a or B5_b (this is super easy to do since each block refers to its previous block by a number + a fingerprint).
 
 The schema represents the case where the block B6 is based upon B5_a, and thus need to retrieve data from context B5_a to check if the rules of uCoin protocol are respected by B6 and decide wether B6 can be added to the blockchain (the chain of B5_a, ..., B3) or not.
+
+#### Source code
+
+I implemented this algorithm in a simple file. Please have a look at below commit to see the technical details.
+
+The commit consists of 2 files: 
+
+* a unit test file, where the full schema example above is tested
+* the CFS library
+
+https://github.com/ucoin-io/ucoin/commit/58fc45ac25fc90d2b76e952e903d6ae155667a4b
