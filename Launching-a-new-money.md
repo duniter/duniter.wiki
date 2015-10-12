@@ -15,6 +15,7 @@ To launch a new money you need to set parameters. For this you can edit the file
 * `sigWoT`: 5, ?
 
 ### Prerequisites
+Before launching block generation, futures members must certify between them. Two future members with `siqQty` parameter set to 1. Each would have received one certification to be member and then block generation could be launched by one of the members.
 * Get minimum members mutually certified to get enough members at launching.
 * Check if you can generate first block n°0:
 ```bash
