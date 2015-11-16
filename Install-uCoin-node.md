@@ -8,7 +8,8 @@ This document is a little guide to install & deploy your own uCoin instance to e
 ## 1. Requirements
 * A server
 * A GNU/Linux distribution (only Ubuntu 14.04+ and Debian 8 is currently working)
-* [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
+* [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager),
+* [Nodejs 0.12 for Fedora](https://ask.fedoraproject.org/en/question/66233/how-do-i-install-nodejs-v012-on-fedora-21/)
 ```bash
 sudo apt-get install nodejs nodejs-legacy npm && sudo npm install -g npm
 ```
@@ -17,7 +18,7 @@ You can check your installation by comparing the versions:
 
 ```bash
 $ node --version
-v0.10.25
+v0.12.x
 
 $ npm --version
 2.9.0
