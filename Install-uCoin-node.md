@@ -21,7 +21,7 @@ $ node --version
 v0.12.x
 
 $ npm --version
-2.9.0
+2.11.x
 
 $ node-gyp --version
 v0.10.10
@@ -36,7 +36,7 @@ $ sudo npm install -g ucoin
 You can check installed version by using:
 ```bash
 $ ucoind --version
-0.11.x
+0.12.x
 ```
 ## 3. Initializing your node
 
