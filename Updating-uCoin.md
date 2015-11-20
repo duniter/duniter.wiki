@@ -1,12 +1,19 @@
-# With NPM
+## With NPM
 
 First, if you use PM2, stop your node:
 
     $ pm2 stop ucoind
 
 Simply run:
+* with npm package:
 
     $ sudo npm install -g ucoin
+
+* or with git version:
+
+   $ cd git repository
+   $ git pull
+   $ npm install
 
 This will actually install or update your current version of ucoin.
 
