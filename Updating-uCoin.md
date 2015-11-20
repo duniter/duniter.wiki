@@ -10,10 +10,11 @@ Simply run:
     $ sudo npm install -g ucoin
 
 * or with git version:
-
-   $ cd git repository
-   $ git pull
-   $ npm install
+```bash
+$ cd git repository
+$ git pull
+$ npm install
+```
 
 This will actually install or update your current version of ucoin.
 
