@@ -31,7 +31,9 @@ v0.10.10
 
 Simply run:
 ```bash
-$ sudo npm install -g ucoin
+$ git clone https://github.com/ucoin-io/ucoin
+$ cd ucoin
+$ sudo npm install
 ```
 You can check installed version by using:
 ```bash
@@ -53,7 +55,7 @@ Once the configuration process is over, start to synchronize with another node:
 
 
 ```bash
-ucoind sync metab.ucoin.io 9201
+node --harmony ucoin/bin/ucoind sync metab.ucoin.io 9201
 ```
 
 uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
@@ -62,7 +64,7 @@ uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting s
 
 
 > ```bash
-> ucoind sync metab.ucoin.io 9201 --nocautious
+> node --harmony ucoin/bin/ucoind sync metab.ucoin.io 9201 --nocautious
 > ```
 
 > Note that you should use this option only if you trust the node you are synchronizing from or if you don't really care about applying incoherent/invalid blocks.
@@ -70,7 +72,7 @@ uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting s
 Once sync is over, you just need to start your node to join the network:
 
 ```bash
-$ ucoind start
+$ node --harmony ucoin/bin/ucoind start
 ```
 
 Your node should then be autonomous and will try to contact other peers if it finds some.
@@ -194,7 +196,7 @@ $ sudo npm install -g pm2
 ##### Start your node
 
 ```bash
-$ pm2 start /usr/bin/ucoind start
+$ pm2 start node --harmony ucoin/bin/ucoind --name ucoin --interpreter=node --node-args="--harmony" -- start
 ```
 or change "/usr/.../ucoind" watching where is with : 
 
@@ -211,20 +213,22 @@ $ pm2 list
 ##### Stop your node
 
 ```bash
-$ pm2 stop ucoind
+$ pm2 stop ucoin
 ```
 
 ##### Restart your node
 
 ```bash
-$ pm2 restart ucoind
+$ pm2 restart ucoin
 ```
 
 ##### Update your node
 
 ```bash
-$ sudo npm install -g ucoin
-$ pm2 reload ucoind
+$ cd git repository
+$ git pull
+$ sudo npm install
+$ pm2 reload ucoin
 ```
 
 ### Configuration management
