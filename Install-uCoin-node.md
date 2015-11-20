@@ -6,14 +6,14 @@ This document is a little guide to install & deploy your own uCoin instance to e
 * Have a mirroring node
 
 ## YunoHost package automatization
-A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install). This package doesn't work actually, but you can get inspired by it.
+A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install). This package doesn't work actually, but you can take inspiration of it.
 
 ## 1. Requirements
 * A server
 * A GNU/Linux distribution (only Ubuntu 14.04+ and Debian 8 is currently working)
 
 ### Node.js 0.12.x
-* [Install Node.js and npm](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager),
+* [Install Node.js and npm on Debian](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager)
 * [Nodejs 0.12 for Fedora](https://ask.fedoraproject.org/en/question/66233/how-do-i-install-nodejs-v012-on-fedora-21/)
 
 You can check your installation by comparing the versions:
@@ -238,7 +238,7 @@ $ pm2 reload ucoin
 At any moment, you can view/change your configuration with:
 
 ```bash
-$ ucoind wizard
+$ node --harmony ucoin/bin/ucoind wizard
 ```
 
 and the restart your node with `pm2 restart ucoind`.
@@ -246,7 +246,7 @@ and the restart your node with `pm2 restart ucoind`.
 But you won't necessarily be interested with *all* parameters, but with few of them. You should use:
 
 ```bash
-$ ucoind wizard basic
+$ node --harmony ucoin/bin/ucoind wizard basic
 [?] Key's salt: 631371803
 [?] Key's password: *********
 [?] Network: use automatic configuration? Yes
@@ -260,7 +260,7 @@ $ ucoind wizard basic
 One thing that may interest you is proof-of-work parameters:
 
 ```bash
-$ ucoind wizard pow
+$ node --harmony ucoin/bin/ucoind wizard pow
 [?] Participate writing the blockchain (when member) Yes
 [?] Start computation of a new block if none received since (seconds) 1200
 [2014-11-21 19:15:53.635] [DEBUG] ucoind - Configuration saved.
@@ -273,7 +273,7 @@ Here, if you do not want to participate to the writing of the blockchain, just a
 You can limit CPU use with the command:
 
 ```bash
-ucoind config --cpu 0.8
+node --harmony ucoin/bin/ucoind config --cpu 0.8
 ```
 
 then restart your node (for example with `pm2 restart ucoind`), and `--cpu` option will be taken into account. You can be sure of it by inspecting your logs:
