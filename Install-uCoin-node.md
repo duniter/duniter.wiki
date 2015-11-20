@@ -5,14 +5,16 @@ This document is a little guide to install & deploy your own uCoin instance to e
 * Participate writing the blockchain (you need to be a member)
 * Have a mirroring node
 
+## YunoHost package automatization
+A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install).
+
 ## 1. Requirements
 * A server
 * A GNU/Linux distribution (only Ubuntu 14.04+ and Debian 8 is currently working)
-* [node.js + npm installed](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager),
+
+### Node.js 0.12.x
+* [Install Node.js and npm](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager),
 * [Nodejs 0.12 for Fedora](https://ask.fedoraproject.org/en/question/66233/how-do-i-install-nodejs-v012-on-fedora-21/)
-```bash
-sudo apt-get install nodejs nodejs-legacy npm && sudo npm install -g npm
-```
 
 You can check your installation by comparing the versions:
 
