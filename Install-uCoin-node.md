@@ -39,7 +39,7 @@ $ sudo npm install
 ```
 You can check installed version by using:
 ```bash
-$ ucoind --version
+$ node --harmony ucoin/bin/ucoind --version
 0.12.x
 ```
 ## 3. Initializing your node
@@ -48,7 +48,7 @@ $ ucoind --version
 
 First of all, run this command to configure your node and sync with the blockchain hosted by `metab.ucoin.io` node:
 ```bash
-ucoind init
+node --harmony ucoin/bin/ucoind init
 ```
 
 You will be asked some questions to configure your node. If your configuration meets the default, you have only to answer 1 question about your node's key. Otherwise, you will have more (network, notably). You can find details of this configuration steps in next section, if you need it.
