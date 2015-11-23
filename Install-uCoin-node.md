@@ -13,7 +13,7 @@ A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_yn
 * A GNU/Linux distribution (only Ubuntu 14.04+ and Debian 8 is currently working)
 
 ### Node.js 0.12.x
-* [Install Node.js and npm on Debian or other OS](https://github.com/nodejs/node-v0.x-archive/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
+* [Install Node.js and npm on Debian or on other OS](https://github.com/nodejs/node-v0.x-archive/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 * [Nodejs 0.12 for Fedora](https://ask.fedoraproject.org/en/question/66233/how-do-i-install-nodejs-v012-on-fedora-21/)
 
 You can check your installation by comparing the versions:
