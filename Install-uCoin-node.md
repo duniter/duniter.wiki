@@ -35,7 +35,7 @@ Simply run:
 ```bash
 $ git clone https://github.com/ucoin-io/ucoin
 $ cd ucoin
-$ sudo npm install
+$ npm install
 ```
 You can check installed version by using:
 ```bash
