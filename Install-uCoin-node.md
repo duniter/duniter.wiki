@@ -198,7 +198,7 @@ $ sudo npm install -g pm2
 ##### Start your node
 
 ```bash
-$ pm2 start node --harmony ucoin/bin/ucoind --name ucoin --interpreter=node --node-args="--harmony" -- start
+$ pm2 start node ucoin/bin/ucoind --name ucoin --interpreter=/usr/bin/node --node-args="--harmony" -- start
 ```
 or change "/usr/.../ucoind" watching where is with : 
 
