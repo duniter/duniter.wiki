@@ -192,13 +192,13 @@ Instead, you should now use `start` command to start your node if you stopped it
 ##### Installation
 
 ```bash
-$ sudo npm install -g pm2
+$ npm install -g pm2
 ```
 
 ##### Start your node
 
 ```bash
-$ pm2 start node ucoin/bin/ucoind --name ucoin --interpreter=/usr/bin/node --node-args="--harmony" -- start
+$ pm2 start ucoin/bin/ucoind --name ucoin --interpreter=/usr/bin/node --node-args="--harmony" -- start
 ```
 or change "/usr/.../ucoind" watching where is with : 
 
