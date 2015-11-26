@@ -1,37 +1,43 @@
-## Goal of this document
+# Goal of this document
 
 This document is a little guide to install & deploy your own uCoin instance to either:
 
 * Participate writing the blockchain (you need to be a member)
 * Have a mirroring node
 
-## YunoHost package automatization
-A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install). This package doesn't work actually, but you can take inspiration of it.
+## 1. Download & Install the software
 
-## 1. Requirements
-* A server
-* A GNU/Linux distribution (only Ubuntu 14.04+ and Debian 8 is currently working)
+### Linux x64 binary
 
-### Node.js 0.12.x
-* [Install Node.js and npm on Debian or on other OS](https://github.com/nodejs/node-v0.x-archive/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
-* [Nodejs 0.12 for Fedora](https://ask.fedoraproject.org/en/question/66233/how-do-i-install-nodejs-v012-on-fedora-21/)
+A build is available for Linux x64 machines. It should work on most recent Linux distributions:
 
-You can check your installation by comparing the versions:
-
-```bash
-$ node --version
-v0.12.x
-
-$ npm --version
-2.11.x
-
-$ node-gyp --version
-v0.10.10
+```
+$ mkdir ucoin-v0.12
+$ curl -kL https://github.com/ucoin-io/ucoin/releases/download/v0.12-beta2/ucoin.tar.gz | tar xz -C ucoin-v0.12
 ```
 
-## 2. Installing uCoin
+### YunoHost package
+A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install). This package doesn't work actually, but you can take inspiration of it.
 
-Simply run:
+### Build from sources
+
+This procedure has been tested with some GNU/Linux distribution only (Ubuntu 14.04+ and Debian 7/8). It may also work on other distributions, without guarantees. Maybe it works on Windows too.
+
+#### Get Node.js 0.12.x
+
+Get and install Node.js using [nvm](https://github.com/creationix/nvm):
+
+```bash
+$ wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.29.0/install.sh | bash
+```
+
+Relaunch your terminal and:
+
+```
+nvm install 0.12
+```
+
+#### Build uCoin
 ```bash
 $ git clone https://github.com/ucoin-io/ucoin
 $ cd ucoin
@@ -39,16 +45,16 @@ $ npm install
 ```
 You can check installed version by using:
 ```bash
-$ node --harmony bin/ucoind --version
+$ ./ucoin --version
 0.12.x
 ```
-## 3. Initializing your node
+## 2. Initialize your node
 
 ### Config & sync
 
 First of all, run this command to configure your node and sync with the blockchain hosted by `metab.ucoin.io` node:
 ```bash
-node --harmony bin/ucoind init
+$ ./ucoin init
 ```
 
 You will be asked some questions to configure your node. If your configuration meets the default, you have only to answer 1 question about your node's key. Otherwise, you will have more (network, notably). You can find details of this configuration steps in next section, if you need it.
@@ -57,7 +63,7 @@ Once the configuration process is over, start to synchronize with another node:
 
 
 ```bash
-node --harmony ucoin/bin/ucoind sync metab.ucoin.io 9201
+$ ./ucoin sync metab.ucoin.io 9201
 ```
 
 uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
@@ -66,7 +72,7 @@ uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting s
 
 
 > ```bash
-> node --harmony ucoin/bin/ucoind sync metab.ucoin.io 9201 --nocautious
+> $ ./ucoin sync metab.ucoin.io 9201 --nocautious
 > ```
 
 > Note that you should use this option only if you trust the node you are synchronizing from or if you don't really care about applying incoherent/invalid blocks.
@@ -74,110 +80,22 @@ uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting s
 Once sync is over, you just need to start your node to join the network:
 
 ```bash
-$ node --harmony ucoin/bin/ucoind start
+$ ./ucoin start
 ```
 
 Your node should then be autonomous and will try to contact other peers if it finds some.
 
-> Note: You can use this command even you already have an existing uCoin database of uCoin v0.11+. In such case, previous data will be completely removed, but **not the configuration** (config will be kept).
+### Reconfigure
 
-### Detailed procedure
-
-#### Configure your key
-
-You should currently have the following message:
-
-```bash
-[?] You need a keypair to identify your node on the network. Would you like to automatically generate it? (Y/n)
-```
-
-If you are a member of the WoT and want to participate computing the blockchain, you must answer no (`n` answer). In such case, your key will be randomly generated.
-
-In the other case, you have to answer `Y` and will be asked for your personal key materials:
+In case you missed something with your network configuration, you may at any moment use:
 
 ```
-[?] Key's salt: my_personal_salt
-[?] Key's password: *************
+$ ./ucoin wizard network
 ```
 
-#### Network configuration
+You will be prompted for each network part that can be configured.
 
-> !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-> **!!! Be careful : this section is going to be updated soon ! The network configuration procedure has changed. !!!**
-
-> !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-If you have this message:
-
-```bash
-[?] UPnP does not seem available. Switch to manual network configuration? (Y/n)
-```
-
-then you should answer `Y` and follow [Manual network configuration](#manual-network-configuration) paragraph below. Otherwise, follow [Automatic network configuration](#automatic-network-configuration) paragraph.
-
-#### Manual network configuration
-
-The following questions are an helper to configure your node without making too much errors. Here is an example of final valid network configuration:
-
-```bash
-[?] IPv4 interface: eth0 192.168.1.18
-[?] IPv6 interface: None
-[?] Port: 9101
-[?] Remote IPv4 88.164.128.33
-[?] Remote IPv6 None
-[?] Remote port: 9101
-```
-
-You can see that network parameters are divided in 2 parts: local & remote parameters.
-
-#### Local parameters
-
-These parameters are what makes your node available *on your local private network*. In our example, these parameters are:
-
-```bash
-[?] IPv4 interface: eth0 192.168.1.18
-[?] IPv6 interface: None
-[?] Port: 9101
-```
-
-You will be likely proposed other parameters for IPv4 & IPv6, depending of your network card configuration. Note that if you select `127.0.0.1` or `::1` values, your node **won't be able to be reached** by other internet nodes. So, unless you want to make a local test, choose other values.
-
-#### Remote parameters
-
-These are the network configuration for others to reach your node outside your private network, for example from the Internet:
-
-```bash
-[?] Remote IPv4 88.164.128.33
-[?] Remote IPv6 None
-[?] Remote port: 9101
-```
-
-This network data will be publicly available, since your node will send it to ucoin network so your node can be forwarded new data (blocks, peers, ...).
-
-This is where you might need to access your Internet box and open a port, and redirect it to your local ucoin instance whose parameters are (in our example):
-
-```bash
-[?] IPv4 interface: eth0 192.168.1.18
-[?] IPv6 interface: None
-[?] Port: 9101
-```
-
-Once you done with network parameters, you can configure your key with [Configure your key](#configure-your-key) paragraph.
-
-#### Automatic network configuration
-
-If you reached this paragraph, you should be able to see something like this in your console:
-
-```bash
------------
-Remote access: 88.163.127.43:31869
-Local access: 192.168.1.35:55762
------------
-```
-
-This means your network and node are fully configured for networking part. Of course, you will have different values than above. That's normal. You can now configure your key on next paragraph.
-## 4. Manage your node
+## 3. Manage your node
 
 ### Start & Stop management
 
@@ -187,7 +105,9 @@ But you should never have to use the `init` command again, which resets your loc
 
 Instead, you should now use `start` command to start your node if you stopped it. You can also use [pm2](https://github.com/Unitech/pm2) to handle your node process, which is the tool we advice to use.
 
-#### PM2
+#### PM2 (requires Node.js & NPM)
+
+If you don't have Node.js installed, see [Get Node.js 0.12.x](#get-nodejs-012x) section above.
 
 ##### Installation
 
@@ -198,12 +118,7 @@ $ npm install -g pm2
 ##### Start your node
 
 ```bash
-$ pm2 start ucoin/bin/ucoind --name ucoin --interpreter=/usr/bin/node --node-args="--harmony" -- start
-```
-or change "/usr/.../ucoind" watching where is with : 
-
-```bash
-$ which ucoind
+$ pm2 start ./bin/ucoind --name ucoin --interpreter=`which node` --node-args="--harmony" -- start
 ```
 
 ##### List your pm2 processes
@@ -224,26 +139,17 @@ $ pm2 stop ucoin
 $ pm2 restart ucoin
 ```
 
-##### Update your node
-
-```bash
-$ cd git repository
-$ git pull
-$ sudo npm install
-$ pm2 reload ucoin
-```
-
 ### Configuration management
 
 At any moment, you can view/change your configuration with:
 
 ```bash
-$ node --harmony ucoin/bin/ucoind wizard
+$ ./ucoin wizard
 ```
 
-and the restart your node with `pm2 restart ucoind`.
+Restart uCoin for parameters to be taken into account.
 
-But you won't necessarily be interested with *all* parameters, but with few of them. You should use:
+You won't necessarily be interested with *all* parameters, but with few of them. You should use:
 
 ```bash
 $ node --harmony ucoin/bin/ucoind wizard basic
@@ -285,6 +191,6 @@ pm2 logs ucoind | grep zeros
 
 uCoin will use 80% of CPU.
 
-## 5. Enjoy!
+## 4. Enjoy!
 
 There we are! You should have your node either computing next block, or just waiting for new data.
