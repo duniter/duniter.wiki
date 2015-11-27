@@ -13,7 +13,7 @@ A build is available for Linux x64 machines. It should work on most recent Linux
 
 ```
 $ mkdir ucoin-v0.12
-$ curl -kL https://github.com/ucoin-io/ucoin/releases/download/v0.12-beta2/ucoin.tar.gz | tar xz -C ucoin-v0.12
+$ curl -kL https://github.com/ucoin-io/ucoin/releases/download/v0.12-beta3/ucoin.tar.gz | tar xz -C ucoin-v0.12
 ```
 
 ### YunoHost package
