@@ -27,6 +27,10 @@ You can [manually build uCoin](https://github.com/ucoin-io/ucoin/wiki/Build-from
 ### YunoHost package
 A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install). This package doesn't work actually, but you can take inspiration of it.
 
+### Docker
+
+Coming soon.
+
 ## 2. Initialize your node
 
 ### Config & sync
