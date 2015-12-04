@@ -1,18 +1,7 @@
-### Update uCoin
-#### with npm package
-```bash
-$ sudo npm install -g ucoin
-```
+First, you just need to repeat [Step 1](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node#1-download--install-the-software) of uCoin installation.
 
-#### with git version
-```bash
-$ cd git repository
-$ git pull
-$ npm install
-```
-This will actually install or update your current version of uCoin.
+Then, restart your node using:
 
-If your uCoin instance is run by PM2, you can update your node version with:
-```bash
-$ pm2 update ucoin
+```
+$ ucoind restart
 ```
