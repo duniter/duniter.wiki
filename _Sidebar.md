@@ -2,8 +2,8 @@
 
 * [Install ucoin node](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node)
 * [Build from sources](https://github.com/ucoin-io/ucoin/wiki/Build-from-sources)
-* [Resync an existing installation](https://github.com/ucoin-io/ucoin/wiki/Resync-an-existing-installation)
 * [Updating uCoin](https://github.com/ucoin-io/ucoin/wiki/Updating-uCoin)
+* [Resync an existing installation](https://github.com/ucoin-io/ucoin/wiki/Resync-an-existing-installation)
 * [Launching a new money](https://github.com/ucoin-io/ucoin/wiki/Launching-a-new-money)
 
 #### Clients
