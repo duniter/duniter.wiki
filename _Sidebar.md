@@ -8,7 +8,7 @@
 
 #### Clients
 
-* [Cutecoin](https://github.com/ucoin-io/cutecoin/wiki)
+* [Sakia](https://github.com/ucoin-io/sakia/wiki)
 * Android client (coming soon)
 
 #### Developers
