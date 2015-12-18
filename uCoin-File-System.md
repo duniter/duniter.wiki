@@ -1,4 +1,4 @@
-Maybe some of you tried the *master* branch of uCoin code lately and noticed that current version is 0.12, which hasn't been releasd yet. This version is particular because it is the first version including **multibranch** feature. This feature also comes with a brand new data management layer which I would like to detail a bit for potential contributors, or just for your own culture of technical aspects of the project :smile: .
+Maybe some of you tried the *master* branch of uCoin code lately and noticed that current version is 0.12. This version is particular because it is the first version including **multibranch** feature. This feature also comes with a brand new data management layer which I would like to detail a bit for potential contributors, or just for your own culture of technical aspects of the project :smile: .
 
 ### The multibranch
 
