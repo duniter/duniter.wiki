@@ -25,7 +25,7 @@ $ wget -qO- https://raw.githubusercontent.com/ucoin-io/ucoin/master/install.sh |
 You can [manually build uCoin](https://github.com/ucoin-io/ucoin/wiki/Build-from-sources) if you prefer to have more control on what happens under the hood.
 
 ### YunoHost package
-A [YunoHost](https://yunohost.org/) [package](https://moul.re/repo/moul/ucoin_ynh/) try to automatize [Node.js 0.12 and uCoin install, to configure, synchronize and run a uCoin node](https://moul.re/repo/moul/ucoin_ynh/src/master/scripts/install). This package doesn't work actually, but you can take inspiration of it.
+A [YunoHost](https://yunohost.org/) [package](https://github.com/ucoin-io/ucoin_ynh) install, configure, synchronize and start a uCoin node.
 
 ### Docker
 
