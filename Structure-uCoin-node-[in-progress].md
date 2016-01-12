@@ -18,9 +18,11 @@
            transactions.js                 ----------> Controller Transactions : ( HTTP requests : /tx/* )
            uds.js                          ----------> Controller UDs : ( HTTP requests : /ud/* )
 
-    # -------------------------------------------------------- app LIB
+
 
 **app/lib/dal/**
+
+    # -------------------------------------------------------- app LIB
 
               fileDAL.js                   ----------> Lib. D.A.L. : Data Access Layer
 
