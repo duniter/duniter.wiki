@@ -4,15 +4,12 @@
                       SOFTWARE STRUCTURE
 ------------------------------------------------------------------------------
 
-**/ucoin**
 
-    # ---------------- APP
+**ucoin/app**
 
-**/app**
+    # -------------------------------------------------------- CONTROLLERS
 
-    # -------------------------------------------------------- app CONTROLLERS
-
-**/controllers/**
+**./controllers/**
 
            node.js                         ----------> Controller Node : ( HTTP requests : /node/* )
            network.js                      ----------> Controller Network : ( HTTP requests : /network/* )
@@ -23,7 +20,7 @@
 
     # -------------------------------------------------------- app LIB
 
-**/lib/dal/**
+**./lib/dal/**
 
               fileDAL.js                   ----------> Lib. D.A.L. : Data Access Layer
 
@@ -42,7 +39,7 @@
                   confDAL.js               ----------> D.A.L. conf.                                :
                   statDAL.js               ----------> D.A.L. stat                                 :
 
-**/lib/entity/**
+**./lib/entity/**
 
 		block.js                       ----------> Entity Block                                :
 	        certification.js               ----------> Entity Certification                        :
@@ -56,9 +53,9 @@
 		stat.js                        ----------> Entity Stat                                 :
 		transaction.js                 ----------> Entity Transaction                          :
 
-**/lib/http/**http400.js               ----------> HTTP Error 400                              :
+**./lib/http/**http400.js               ----------> HTTP Error 400                              :
 
-**/lib/streams/parsers/doc/**
+**./lib/streams/parsers/doc/**
 
 		GenericParser.js               ----------> Lib. Streams Parsers Doc. GenericParser 
 		block.js                       ----------> Lib. Streams Parsers Doc. Block         
@@ -69,16 +66,16 @@
 		revocation.js                  ----------> Lib. Streams Parsers Doc. Revocation        :
 		transaction.js                 ----------> Lib. Streams Parsers Doc. Transaction       :
 
-**/lib/steams/parsers/**http2raw.js        ----------> Lib. Streams Parsers HTTP2raw              
+**./lib/steams/parsers/**http2raw.js        ----------> Lib. Streams Parsers HTTP2raw              
 
-**/lib/streams/**
+**./lib/streams/**
 
 		bma.js                         ----------> Lib. Streams BMA  : functions : listenInterface() , listenWebSocket()
 		jsoner.js                      ----------> Lib. Streams JSONer    : Formats data to the JSON format ?
 		multicaster.js                 ----------> Lib. Streams Multicaster  : functions "Send data" ?
 		router.js                      ----------> Lib. Streams Router                        
 
-**/lib/**
+**./lib/**
 
             constants.js                   ----------> Lib. constants definition
             cfs.js                         ----------> Lib. Core File System  : To write to the local database ?
@@ -108,7 +105,7 @@
 
       # -------------------------------------------------------- app SERVICE
 
-**/service/**
+**./service/**
 
             BlockchainService.js           ----------> Service BlockchainService                  
             HTTPService.js                 ----------> Service HTTPService                        
@@ -127,7 +124,7 @@
 
       # -------------------------------------------------------- Binary files
 
-**/bin/**
+**ucoin/bin/**
 
 		      sha1
 		      ucoind
@@ -135,14 +132,14 @@
 
       # -------------------------------------------------------- Logs files
 
-**/conf/**
+**ucoin/conf/**
 
 		      logs.json                        ---------- >   Logs of the running program
 
 
       # -------------------------------------------------------- Doc. files
 
-**/doc/**
+**ucoin/doc/**
 
 		      HTTP_API.md
 		      Protocol.md
@@ -152,20 +149,20 @@
 
       # -------------------------------------------------------- 0ther files
 
-**/public/**
+**ucoin/public/**
 
 		      favicon.ico
 
       # -------------------------------------------------------- Docker files
 
-**/share/docker/**
+**ucoin/share/docker/**
 		      run.sh                           ---------- >
 		      setup.sh                         ---------- >
 
 
       # -------------------------------------------------------- TEST
 
-**/test/**
+**ucoin/test/**
 	    /test/dal/dal.js               ---------- >
 
             /test/data/membership/cat            ---------- >
