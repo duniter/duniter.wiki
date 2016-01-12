@@ -8,11 +8,12 @@
 
     # ---------------- APP
 
-    **/app**
+**/app**
 
     # -------------------------------------------------------- app CONTROLLERS
 
-        \**/controllers/**
+**/controllers/**
+
            node.js                         ----------> Controller Node : ( HTTP requests : /node/* )
            network.js                      ----------> Controller Network : ( HTTP requests : /network/* )
            wot.js                          ----------> Controller WoT : ( HTTP requests : /wot/* )
@@ -22,7 +23,8 @@
 
     # -------------------------------------------------------- app LIB
 
-        **/lib/dal/**
+**/lib/dal/**
+
               fileDAL.js                   ----------> Lib. D.A.L. : Data Access Layer
 
               **fileDAL/**
@@ -40,7 +42,8 @@
                   confDAL.js               ----------> D.A.L. conf.                                :
                   statDAL.js               ----------> D.A.L. stat                                 :
 
-	**/lib/entity/**
+**/lib/entity/**
+
 		block.js                       ----------> Entity Block                                :
 	        certification.js               ----------> Entity Certification                        :
 		configuration.js               ----------> Entity Configuration                        :
@@ -53,9 +56,10 @@
 		stat.js                        ----------> Entity Stat                                 :
 		transaction.js                 ----------> Entity Transaction                          :
 
-    **/lib/http/**http400.js               ----------> HTTP Error 400                              :
+**/lib/http/**http400.js               ----------> HTTP Error 400                              :
 
-    **/lib/streams/parsers/doc/**
+**/lib/streams/parsers/doc/**
+
 		GenericParser.js               ----------> Lib. Streams Parsers Doc. GenericParser 
 		block.js                       ----------> Lib. Streams Parsers Doc. Block         
 		identity.js                    ----------> Lib. Streams Parsers Doc. Identity      
@@ -65,15 +69,17 @@
 		revocation.js                  ----------> Lib. Streams Parsers Doc. Revocation        :
 		transaction.js                 ----------> Lib. Streams Parsers Doc. Transaction       :
 
-        **/lib/steams/parsers/**http2raw.js        ----------> Lib. Streams Parsers HTTP2raw              
+**/lib/steams/parsers/**http2raw.js        ----------> Lib. Streams Parsers HTTP2raw              
 
-        **/lib/streams/**
+**/lib/streams/**
+
 		bma.js                         ----------> Lib. Streams BMA  : functions : listenInterface() , listenWebSocket()
 		jsoner.js                      ----------> Lib. Streams JSONer    : Formats data to the JSON format ?
 		multicaster.js                 ----------> Lib. Streams Multicaster  : functions "Send data" ?
 		router.js                      ----------> Lib. Streams Router                        
 
-        **/lib/**
+**/lib/**
+
             constants.js                   ----------> Lib. constants definition
             cfs.js                         ----------> Lib. Core File System  : To write to the local database ?
             blockchainContext.js           ----------> Lib. blockchain Context                    
@@ -102,7 +108,8 @@
 
       # -------------------------------------------------------- app SERVICE
 
-        **/service/**
+**/service/**
+
             BlockchainService.js           ----------> Service BlockchainService                  
             HTTPService.js                 ----------> Service HTTPService                        
             IdentityService.js             ----------> Service IdentityService                    
@@ -120,20 +127,23 @@
 
       # -------------------------------------------------------- Binary files
 
-      /bin/
+**/bin/**
+
 		      sha1
 		      ucoind
 
 
       # -------------------------------------------------------- Logs files
 
-      /conf/
+**/conf/**
+
 		      logs.json                        ---------- >   Logs of the running program
 
 
       # -------------------------------------------------------- Doc. files
 
-      /doc/
+**/doc/**
+
 		      HTTP_API.md
 		      Protocol.md
 		      architecture.md
@@ -142,22 +152,23 @@
 
       # -------------------------------------------------------- 0ther files
 
-	    /public/
+**/public/**
+
 		      favicon.ico
 
       # -------------------------------------------------------- Docker files
 
-	    /share/docker/
+**/share/docker/**
 		      run.sh                           ---------- >
 		      setup.sh                         ---------- >
 
 
       # -------------------------------------------------------- TEST
 
-
+**/test/**
 	    /test/dal/dal.js               ---------- >
 
-      /test/data/membership/cat            ---------- >
+            /test/data/membership/cat            ---------- >
 	    /test/data/peering/
 		cat.peering                ---------- >
 		ubot1.peering              ---------- >
