@@ -9,7 +9,7 @@
 
     # -------------------------------------------------------- CONTROLLERS
 
-**./controllers/**
+**. /controllers/**
 
            node.js                         ----------> Controller Node : ( HTTP requests : /node/* )
            network.js                      ----------> Controller Network : ( HTTP requests : /network/* )
