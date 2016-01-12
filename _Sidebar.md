@@ -22,4 +22,4 @@
 
 * [FR - Conseils pour débuter avec uCoin](https://github.com/ucoin-io/ucoin/wiki/FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
 * [EN - Dictionary uCoin](https://github.com/ucoin-io/ucoin/wiki/EN%5D-Dictionary-_-uCoin-project)
-* [EN - uCoin Structure of the server](https://github.com/ucoin-io/ucoin/wiki/Structure-uCoin-node-%5Bin-progress%5D)
+* [EN - Structure of the server uCoin](https://github.com/ucoin-io/ucoin/wiki/Structure-uCoin-node-%5Bin-progress%5D)
