@@ -15,3 +15,10 @@
 
 * [Dive into the code](https://github.com/ucoin-io/ucoin/wiki/Dive-into-the-code)
 * [uCoin File System](https://github.com/ucoin-io/ucoin/wiki/uCoin-File-System)
+
+#### sb contrib' 
+
+* [FR - Lexique](https://github.com/ucoin-io/ucoin/wiki/FR%5D-Lexique-uCoin)
+* [EN - Dictionary](https://github.com/ucoin-io/ucoin/wiki/EN%5D-Dictionary-_-uCoin-project)
+* [FR - Commencer avec uCoin](https://github.com/ucoin-io/ucoin/wiki/FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
+* [uCoin Structure of the server](https://github.com/ucoin-io/ucoin/wiki/Structure-uCoin-node-%5Bin-progress%5D)
