@@ -103,7 +103,7 @@
       multipleLinesExtract.js        ----------> Lib. multipleLinesExtract : module.exports only defined
       md5.js                         ----------> Lib. MD5 : crypto instructions ( 5 lines )
 
-      # -------------------------------------------------------- app SERVICE
+
 
 **app/service/**
 
