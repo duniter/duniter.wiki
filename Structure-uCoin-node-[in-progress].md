@@ -1,4 +1,10 @@
 
+uCoin-dev
+------------------
+Node.JS
+------------------
+
+
 
 ------------------------------------------------------------------------------
                       SOFTWARE STRUCTURE
@@ -13,20 +19,20 @@
     # -------------------------------------------------------- app CONTROLLERS
 
         /controllers/
-           node.js                         ----------> Controller Node                             : ( HTTP requests : /node/* )
-           network.js                      ----------> Controller Network                          : ( HTTP requests : /network/* )
-           wot.js                          ----------> Controller WoT                              : ( HTTP requests : /wot/* )
-           blockchain.js                   ----------> Controller Blockchain                       : ( HTTP requests : /blockchain/* )
-           transactions.js                 ----------> Controller Transactions                     : ( HTTP requests : /tx/* )
-           uds.js                          ----------> Controller UDs                              : ( HTTP requests : /ud/* )
+           node.js                         ----------> Controller Node : ( HTTP requests : /node/* )
+           network.js                      ----------> Controller Network : ( HTTP requests : /network/* )
+           wot.js                          ----------> Controller WoT : ( HTTP requests : /wot/* )
+           blockchain.js                   ----------> Controller Blockchain : ( HTTP requests : /blockchain/* )
+           transactions.js                 ----------> Controller Transactions : ( HTTP requests : /tx/* )
+           uds.js                          ----------> Controller UDs : ( HTTP requests : /ud/* )
 
     # -------------------------------------------------------- app LIB
 
         /lib/dal/
-              fileDAL.js                   ----------> Lib. D.A.L.                                 : Data Access Layer _ 1300 lines
+              fileDAL.js                   ----------> Lib. D.A.L. : Data Access Layer
 
               fileDAL/
-                  AbstractCFS.js           ----------> Core File System                            : To write to the local database ?
+                  AbstractCFS.js           ----------> Core File System : To write to the local database ?
                   AbstractLoki.js          ----------> Temporary memory                            :
                   BlockDAL.js              ----------> D.A.L. Block                                :
                   CertDAL.js               ----------> D.A.L. Cert.                                :
@@ -56,61 +62,61 @@
 			  /lib/http/http400.js               ----------> HTTP Error 400                              :
 
 		    /lib/streams/parsers/doc/
-						GenericParser.js               ----------> Lib. Streams Parsers Doc. GenericParser     :   -> See description into it
-						block.js                       ----------> Lib. Streams Parsers Doc. Block             :   -> See description into it
-						identity.js                    ----------> Lib. Streams Parsers Doc. Identity          :   -> See description into it
-						index.js                       ----------> Lib. Streams Parsers Doc. Index             : 15 lines
+						GenericParser.js               ----------> Lib. Streams Parsers Doc. GenericParser 
+						block.js                       ----------> Lib. Streams Parsers Doc. Block         
+						identity.js                    ----------> Lib. Streams Parsers Doc. Identity      
+						index.js                       ----------> Lib. Streams Parsers Doc. Index         
 						membership.js                  ----------> Lib. Streams Parsers Doc. Membership        :
 						peer.js                        ----------> Lib. Streams Parsers Doc. Peer              :
 						revocation.js                  ----------> Lib. Streams Parsers Doc. Revocation        :
 						transaction.js                 ----------> Lib. Streams Parsers Doc. Transaction       :
 
-        /lib/steams/parsers/http2raw.js    ----------> Lib. Streams Parsers HTTP2raw               :    -> See description into it  ( 142 lines )
+        /lib/steams/parsers/http2raw.js    ----------> Lib. Streams Parsers HTTP2raw              
 
         /lib/streams/
 				    bma.js                         ----------> Lib. Streams BMA                            : functions : listenInterface() , listenWebSocket()
 				    jsoner.js                      ----------> Lib. Streams JSONer                         : Formats data to the JSON format ?
 				    multicaster.js                 ----------> Lib. Streams Multicaster                    : functions "Send data" ?
-				    router.js                      ----------> Lib. Streams Router                         :      -> See description into it
+				    router.js                      ----------> Lib. Streams Router                        
 
         /lib/
             constants.js                   ----------> Lib. constants definition
             cfs.js                         ----------> Lib. Core File System                       : To write to the local database ?
-			      blockchainContext.js           ----------> Lib. blockchain Context                     :     -> See description into it ( 800 lines )
-			      blockchainDao.js               ----------> Lib. blockchain DAO                         :     -> See description into it
+			      blockchainContext.js           ----------> Lib. blockchain Context                    
+			      blockchainDao.js               ----------> Lib. blockchain DAO                        
 			      common.js                      ----------> Lib. common                                 : only module.exports defined
 			      crypto.js                      ----------> Lib. crypto                                 : Handles crypto functions
-			      globalValidator.js             ----------> Lib. globalValidator                        :     -> See description into it ( 1400 lines )
-			      localValidator.js              ----------> Lib. local validator                        :     -> See description into it ( 800 lines )
+			      globalValidator.js             ----------> Lib. globalValidator                       
+			      localValidator.js              ----------> Lib. local validator                       
 			      hexstrdump.js                  ----------> Lib. hexa str dump                          : module.exports only defined
-			      proof.js                       ----------> Lib. proof                                  :    -> See description into it
+			      proof.js                       ----------> Lib. proof                                 
 			      signature.js                   ----------> Lib. signature                              : Uses Crypto/crypto.sign
-			      split.js                       ----------> Lib. split                                  : 3 lines
-			      sync.js                        ----------> Lib. sync                                   :     -> See description into it
-			      trim.js                        ----------> Lib. trim                                   : 2 lines
-                              dos2unix.js                    ----------> Lib. DOS 2 Unix                             : ( 30 lines )
-			      unix2dos.js                    ----------> Lib. Unix 2 DOS                             : ( 30 lines )
-			      upnp.js                        ----------> Lib. UPnP                                   : openPort() ( 70 lines )
-			      wizard.js                      ----------> Lib. wizard                                 :     -> See description into it
+			      split.js                       ----------> Lib. split                                 
+			      sync.js                        ----------> Lib. sync                                  
+			      trim.js                        ----------> Lib. trim                                  
+            dos2unix.js                    ----------> Lib. DOS 2 Unix                            
+			      unix2dos.js                    ----------> Lib. Unix 2 DOS                            
+			      upnp.js                        ----------> Lib. UPnP                                   : openPort() 
+			      wizard.js                      ----------> Lib. wizard                                
 			      logger.js                      ----------> Lib. Logs                                   : Handles logs ?
 			      rawer.js                       ----------> Lib. rawer                                  : Formats to ?
-                              base58.js                      ----------> Lib. Base58                                 : Encoding
+            base58.js                      ----------> Lib. Base58                                 : Encoding
 			      base64.js                      ----------> Lib. Base64                                 : Encoding
 			      simpleLineExtract.js           ----------> Lib. simpleLineExtract                      : module.exports only defined
-                              multipleLinesExtract.js        ----------> Lib. multipleLinesExtract                   : module.exports only defined  ( 5 lines )
+            multipleLinesExtract.js        ----------> Lib. multipleLinesExtract                   : module.exports only defined  ( 5 lines )
 			      md5.js                         ----------> Lib. MD5                                    : crypto instructions ( 5 lines )
 
       # -------------------------------------------------------- app SERVICE
 
 		    /service/
-            BlockchainService.js           ----------> Service BlockchainService                   : 1600 lines
-            HTTPService.js                 ----------> Service HTTPService                         : 15 lines
-			      IdentityService.js             ----------> Service IdentityService                     :     -> See description into it
-			      MembershipService.js           ----------> Service MembershipService                   :     -> See description into it
+            BlockchainService.js           ----------> Service BlockchainService                  
+            HTTPService.js                 ----------> Service HTTPService                        
+			      IdentityService.js             ----------> Service IdentityService                    
+			      MembershipService.js           ----------> Service MembershipService                  
 			      MerkleService.js               ----------> Service MerkleService                       : Extract of leaves, a leaf
-			      ParametersService.js           ----------> Service ParametersService                   :     -> See description into it
-			      PeeringService.js              ----------> Service PeeringService                      :     -> See description into it
-			      TransactionsService.js         ----------> Service TransactionsService                 :     -> See description into it
+			      ParametersService.js           ----------> Service ParametersService                  
+			      PeeringService.js              ----------> Service PeeringService                     
+			      TransactionsService.js         ----------> Service TransactionsService                
 
       # -------------------------------------------------------- END app
       # ----------------------------------------------------
