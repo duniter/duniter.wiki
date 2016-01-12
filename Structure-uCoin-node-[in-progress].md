@@ -9,7 +9,7 @@
 
     # -------------------------------------------------------- CONTROLLERS
 
-**. /controllers/**
+**app/controllers/**
 
            node.js                         ----------> Controller Node : ( HTTP requests : /node/* )
            network.js                      ----------> Controller Network : ( HTTP requests : /network/* )
@@ -20,7 +20,7 @@
 
     # -------------------------------------------------------- app LIB
 
-**./lib/dal/**
+**app/lib/dal/**
 
               fileDAL.js                   ----------> Lib. D.A.L. : Data Access Layer
 
@@ -39,7 +39,7 @@
                   confDAL.js               ----------> D.A.L. conf.                                :
                   statDAL.js               ----------> D.A.L. stat                                 :
 
-**./lib/entity/**
+**app/lib/entity/**
 
 		block.js                       ----------> Entity Block                                :
 	        certification.js               ----------> Entity Certification                        :
@@ -53,9 +53,9 @@
 		stat.js                        ----------> Entity Stat                                 :
 		transaction.js                 ----------> Entity Transaction                          :
 
-**./lib/http/**http400.js               ----------> HTTP Error 400                              :
+**app/lib/http/**http400.js               ----------> HTTP Error 400                              :
 
-**./lib/streams/parsers/doc/**
+**app/lib/streams/parsers/doc/**
 
 		GenericParser.js               ----------> Lib. Streams Parsers Doc. GenericParser 
 		block.js                       ----------> Lib. Streams Parsers Doc. Block         
@@ -66,16 +66,16 @@
 		revocation.js                  ----------> Lib. Streams Parsers Doc. Revocation        :
 		transaction.js                 ----------> Lib. Streams Parsers Doc. Transaction       :
 
-**./lib/steams/parsers/**http2raw.js        ----------> Lib. Streams Parsers HTTP2raw              
+**app/lib/steams/parsers/**http2raw.js        ----------> Lib. Streams Parsers HTTP2raw              
 
-**./lib/streams/**
+**app/lib/streams/**
 
 		bma.js                         ----------> Lib. Streams BMA  : functions : listenInterface() , listenWebSocket()
 		jsoner.js                      ----------> Lib. Streams JSONer    : Formats data to the JSON format ?
 		multicaster.js                 ----------> Lib. Streams Multicaster  : functions "Send data" ?
 		router.js                      ----------> Lib. Streams Router                        
 
-**./lib/**
+**app/lib/**
 
             constants.js                   ----------> Lib. constants definition
             cfs.js                         ----------> Lib. Core File System  : To write to the local database ?
@@ -105,7 +105,7 @@
 
       # -------------------------------------------------------- app SERVICE
 
-**./service/**
+**app/service/**
 
             BlockchainService.js           ----------> Service BlockchainService                  
             HTTPService.js                 ----------> Service HTTPService                        
