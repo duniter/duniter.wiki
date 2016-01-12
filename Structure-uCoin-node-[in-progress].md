@@ -6,13 +6,13 @@
 
 **/ucoin**
 
-# ---------------- APP
+    # ---------------- APP
 
     **/app**
 
     # -------------------------------------------------------- app CONTROLLERS
 
-        **/controllers/**
+        \**/controllers/**
            node.js                         ----------> Controller Node : ( HTTP requests : /node/* )
            network.js                      ----------> Controller Network : ( HTTP requests : /network/* )
            wot.js                          ----------> Controller WoT : ( HTTP requests : /wot/* )
