@@ -77,31 +77,31 @@
 
 **app/lib/**
 
-            constants.js                   ----------> Lib. constants definition
-            cfs.js                         ----------> Lib. Core File System  : To write to the local database ?
-            blockchainContext.js           ----------> Lib. blockchain Context                    
-            blockchainDao.js               ----------> Lib. blockchain DAO                        
-            common.js                      ----------> Lib. common : only module.exports defined
-            crypto.js                      ----------> Lib. crypto : Handles crypto functions
-	    globalValidator.js             ----------> Lib. globalValidator                       
-	    localValidator.js              ----------> Lib. local validator                       
-	    hexstrdump.js                  ----------> Lib. hexa str dump : module.exports only defined
-	    proof.js                       ----------> Lib. proof                                 
-	    signature.js                   ----------> Lib. signature : Uses Crypto/crypto.sign
-            split.js                       ----------> Lib. split                                 
-	    sync.js                        ----------> Lib. sync                                  
-	    trim.js                        ----------> Lib. trim                                  
-            dos2unix.js                    ----------> Lib. DOS 2 Unix                            
-	    unix2dos.js                    ----------> Lib. Unix 2 DOS                            
-	    upnp.js                        ----------> Lib. UPnP  : openPort() 
-	    wizard.js                      ----------> Lib. wizard                                
-	    logger.js                      ----------> Lib. Logs  : Handles logs ?
-	    rawer.js                       ----------> Lib. rawer  : Formats to ?
-            base58.js                      ----------> Lib. Base58 : Encoding
-	    base64.js                      ----------> Lib. Base64 : Encoding
-	    simpleLineExtract.js           ----------> Lib. simpleLineExtract : module.exports only defined
-            multipleLinesExtract.js        ----------> Lib. multipleLinesExtract : module.exports only defined
-            md5.js                         ----------> Lib. MD5 : crypto instructions ( 5 lines )
+constants.js                   ----------> Lib. constants definition
+cfs.js                         ----------> Lib. Core File System  : To write to the local database ?
+blockchainContext.js           ----------> Lib. blockchain Context                    
+blockchainDao.js               ----------> Lib. blockchain DAO                        
+common.js                      ----------> Lib. common : only module.exports defined
+crypto.js                      ----------> Lib. crypto : Handles crypto functions
+globalValidator.js             ----------> Lib. globalValidator                       
+localValidator.js              ----------> Lib. local validator                       
+hexstrdump.js                  ----------> Lib. hexa str dump : module.exports only defined
+proof.js                       ----------> Lib. proof                                 
+signature.js                   ----------> Lib. signature : Uses Crypto/crypto.sign
+split.js                       ----------> Lib. split                                 
+sync.js                        ----------> Lib. sync                                  
+trim.js                        ----------> Lib. trim                                  
+dos2unix.js                    ----------> Lib. DOS 2 Unix                            
+unix2dos.js                    ----------> Lib. Unix 2 DOS                            
+upnp.js                        ----------> Lib. UPnP  : openPort() 
+wizard.js                      ----------> Lib. wizard                                
+logger.js                      ----------> Lib. Logs  : Handles logs ?
+rawer.js                       ----------> Lib. rawer  : Formats to ?
+base58.js                      ----------> Lib. Base58 : Encoding
+base64.js                      ----------> Lib. Base64 : Encoding
+simpleLineExtract.js           ----------> Lib. simpleLineExtract : module.exports only defined
+multipleLinesExtract.js        ----------> Lib. multipleLinesExtract : module.exports only defined
+md5.js                         ----------> Lib. MD5 : crypto instructions ( 5 lines )
 
       # -------------------------------------------------------- app SERVICE
 
