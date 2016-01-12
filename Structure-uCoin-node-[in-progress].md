@@ -105,12 +105,12 @@
         /service/
             BlockchainService.js           ----------> Service BlockchainService                  
             HTTPService.js                 ----------> Service HTTPService                        
-	    IdentityService.js             ----------> Service IdentityService                    
-	    MembershipService.js           ----------> Service MembershipService                  
-	    MerkleService.js               ----------> Service MerkleService : Extract of leaves, a leaf
-	    ParametersService.js           ----------> Service ParametersService                  
-	    PeeringService.js              ----------> Service PeeringService                     
-	    TransactionsService.js         ----------> Service TransactionsService                
+            IdentityService.js             ----------> Service IdentityService                    
+            MembershipService.js           ----------> Service MembershipService                  
+            MerkleService.js               ----------> Service MerkleService : Extract of leaves, a leaf
+            ParametersService.js           ----------> Service ParametersService                  
+            PeeringService.js              ----------> Service PeeringService                     
+            TransactionsService.js         ----------> Service TransactionsService                
 
       # -------------------------------------------------------- END app
       # ----------------------------------------------------
