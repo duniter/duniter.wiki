@@ -8,8 +8,8 @@
 
 #### Clients
 
-* [Sakia](https://github.com/ucoin-io/sakia/wiki)
-* Android client (coming soon)
+* [Sakia wallet](https://github.com/ucoin-io/sakia/wiki)
+* [Android client](http://www.ucoin.fr/utiliser/ucoinapps-android/)
 
 #### Developers
 
