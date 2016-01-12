@@ -77,7 +77,7 @@
 
 **app/lib/**
 
-constants.js                   ----------> Lib. constants definition
+   constants.js                   ----------> Lib. constants definition
 cfs.js                         ----------> Lib. Core File System  : To write to the local database ?
 blockchainContext.js           ----------> Lib. blockchain Context                    
 blockchainDao.js               ----------> Lib. blockchain DAO                        
