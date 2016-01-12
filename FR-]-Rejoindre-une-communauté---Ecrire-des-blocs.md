@@ -1,0 +1,21 @@
+##### Pour faire partie d'une communauté monétaire une personne doit :
+
+1) [Télécharger et installer un logiciel client](https://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143).<br />
+2) Créer une identité sur le réseau, en spécifiant son pseudo, son mot de passe et son "sel" / "cryptoId", ainsi que la communauté à rejoindre.<br />
+3) La personne doit publier son pseudo / uid sur le réseau via la fonction **"Publish UID"**.<br />
+4) La personne doit demander à 3 membres différents dans la communauté MetaBrouzouf de la certifier pour y entrer. Le nombre requis de certifications est définit par les membres fondateurs de la communauté et inscrite dans le réseau.<br />
+5) Une fois les certifications récoltées, la personne devient membre de la communauté, pour une durée d'un mois concernant la communauté MetaBrouzouf. La durée est définie par les membres fondateurs de la communauté et inscrite de façon permanente dans le réseau. <br /><br />
+
+6) Avant que l'expiration de l'adhésion s'effectue, le membre peut à nouveau renouveler son adhésion via la fonctionnalité **"Renew membership"**, ainsi la personne en fin de d'adhésion ne perdra pas son status de membre et continuera à bénéficier du dividende.<br />
+7) Si l'adhésion d'une personne est expirée, elle perd son status de membre. Elle peut si elle le souhaite demander de nouvelles certifications pour à nouveau rejoindre une communauté.<br /> 
+
+<br />
+
+----------
+<br />
+##### Pour écrire des blocs dans le réseau une personne doit :
+
+1) Posséder un serveur en ligne ([type VPS chez OVH](https://www.ovh.com/fr/vps/) ou un serveur personnel) fonctionnant avec le logiciel [uCoin](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node) ( avec la dernière version du logiciel ) <br />
+2) Être membre de la communauté monétaire. (Voir le processus d'adhésion plus haut) <br />
+3) Le logiciel (serveur / noeud) du membre écrira des blocs quand c'est à son tour d'écrire, la désignation se fait de manière aléatoire. <br />
+4) Lorsque le logiciel (serveur / noeud) du membre a écrit un bloc dans le réseau, sa puissance de calcul est diminuée automatiquement pour laisser les autres membres la possibilité d'écrire à leur tour des blocs. <br />
