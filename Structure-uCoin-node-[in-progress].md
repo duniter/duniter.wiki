@@ -88,16 +88,16 @@
 			      split.js                       ----------> Lib. split                                  : 3 lines
 			      sync.js                        ----------> Lib. sync                                   :     -> See description into it
 			      trim.js                        ----------> Lib. trim                                   : 2 lines
-            dos2unix.js                    ----------> Lib. DOS 2 Unix                             : ( 30 lines )
+                              dos2unix.js                    ----------> Lib. DOS 2 Unix                             : ( 30 lines )
 			      unix2dos.js                    ----------> Lib. Unix 2 DOS                             : ( 30 lines )
 			      upnp.js                        ----------> Lib. UPnP                                   : openPort() ( 70 lines )
 			      wizard.js                      ----------> Lib. wizard                                 :     -> See description into it
 			      logger.js                      ----------> Lib. Logs                                   : Handles logs ?
 			      rawer.js                       ----------> Lib. rawer                                  : Formats to ?
-            base58.js                      ----------> Lib. Base58                                 : Encoding
+                              base58.js                      ----------> Lib. Base58                                 : Encoding
 			      base64.js                      ----------> Lib. Base64                                 : Encoding
 			      simpleLineExtract.js           ----------> Lib. simpleLineExtract                      : module.exports only defined
-            multipleLinesExtract.js        ----------> Lib. multipleLinesExtract                   : module.exports only defined  ( 5 lines )
+                              multipleLinesExtract.js        ----------> Lib. multipleLinesExtract                   : module.exports only defined  ( 5 lines )
 			      md5.js                         ----------> Lib. MD5                                    : crypto instructions ( 5 lines )
 
       # -------------------------------------------------------- app SERVICE
