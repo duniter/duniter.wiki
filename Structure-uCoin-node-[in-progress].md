@@ -102,7 +102,7 @@
 
       # -------------------------------------------------------- app SERVICE
 
-		    /service/
+        /service/
             BlockchainService.js           ----------> Service BlockchainService                  
             HTTPService.js                 ----------> Service HTTPService                        
 	    IdentityService.js             ----------> Service IdentityService                    
@@ -125,14 +125,10 @@
 		      ucoind
 
 
-
-
       # -------------------------------------------------------- Logs files
 
       /conf/
 		      logs.json                        ---------- >   Logs of the running program
-
-
 
 
       # -------------------------------------------------------- Doc. files
@@ -144,23 +140,16 @@
 		      Manual-config.md
 
 
-
-
       # -------------------------------------------------------- 0ther files
 
 	    /public/
 		      favicon.ico
-
-
-
 
       # -------------------------------------------------------- Docker files
 
 	    /share/docker/
 		      run.sh                           ---------- >
 		      setup.sh                         ---------- >
-
-
 
 
       # -------------------------------------------------------- TEST
