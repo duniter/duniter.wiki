@@ -1,7 +1,5 @@
 
-<br />
-
-**un réseau :** A set of nodes linked together and communicating according to defined protocol.
+**A network :** A set of nodes linked together and communicating according to defined protocol.
 
 **A web of trust :**
  	A network of members who are certified together. They form a web of trust.
