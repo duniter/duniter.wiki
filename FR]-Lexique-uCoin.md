@@ -3,12 +3,12 @@
 <br />
 
 **un réseau :**
-Un ensemble de noeuds reliés entre eux et communiquants selon un protocole défini.
+ensemble de noeuds reliés entre eux et communiquants selon un protocole défini.
 
 **une toile de confiance :**
- 	Un réseau de membres qui se sont certifiés entre eux. Ils forment une toile de confiance.
+ 	réseau de membres qui se sont certifiés entre eux. Ils forment une toile de confiance.
 
-**un noeud :**
+**un nœud :**
  	Un serveur pour lancer une instance du programme.
 
 **Une adhésion :**
@@ -24,14 +24,14 @@ Un ensemble de noeuds reliés entre eux et communiquants selon un protocole déf
  	Une identité dans le réseau, certifiée par la communauté monétaire, qui peut écrire des blocs dans la blockchain.
 
 **un "publieur" :**
- 	Celui qui publie / écrit un block dans la blockchain.
+ 	Celui qui publie / écrit un bloc dans la blockchain.
 
 **un "certifieur" :**
  	Celui qui certifie une auto-certification.
  	
 **une certification (document) :**
 * Auto-Certification (doc.) : identité + méta-données + signature
-* Auto-Revocation (doc.) : identité + méta-données + méta-données de révocation + signature
+* Auto-Révocation (doc.) : identité + méta-données + méta-données de révocation + signature
 * Certification (doc.) : L'auto-certification d'une identité + la signature d'une autre identité sur cette auto-certification.
 
 **une signature :**
@@ -56,7 +56,7 @@ Un ensemble de noeuds reliés entre eux et communiquants selon un protocole déf
  	Contient une transaction et les méta-données dans le réseau.
 
 **Un "hardship" :**
- 	La puissance de calcul pour écrire un bloc concernant un noeud.
+ 	La puissance de calcul pour écrire un bloc concernant un nœud.
 
 **Une "blockchain" :**
  	Un ensemble de blocs formant le réseau.
@@ -76,6 +76,6 @@ Un ensemble de noeuds reliés entre eux et communiquants selon un protocole déf
 * **A.P.I. :** Interface (logicielle) de programmation
 * **Websocket :** https://fr.wikipedia.org/wiki/WebSocket
 * **Node / server :** un ordinateur traitant les informations du réseau.
-* **Get :** Une requête sur le protocole HTTP pour obtenir des informations sur un noeud/serveur spécifique.
-* **Post :** Une requête sur le protocole HTTP  pour envoyer des informations sur le réseau, à travers un noeud/serveur spécifique.
-* **Endpoint :** Une définition pour se connecter à un noeud du réseau, composée d'un nom de domaine : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+* **Get :** Une requête sur le protocole HTTP pour obtenir des informations sur un nœud/serveur spécifique.
+* **Post :** Une requête sur le protocole HTTP  pour envoyer des informations sur le réseau, à travers un nœud/serveur spécifique.
+* **Endpoint :** Une définition pour se connecter à un nœud du réseau, composée d'un nom de domaine : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
