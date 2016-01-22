@@ -57,8 +57,8 @@
 **a block :**
  	Contains a transaction and their meta-data in the network.
 
-**A hardship :**
- 	The power of computation to write a block concerned a node.
+**hardship :**
+ 	The power of computation to write a block concerning a node.
 
 **A "blockchain" :**
  	A set of blocks forming the network.
