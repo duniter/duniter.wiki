@@ -67,7 +67,7 @@
 --------------------
 
 #### Abbreviations :
-* **ud :** an Universal dividende
+* **ud :** an Universal Dividend
 * **tx :** a transaction
 * **Merkle :** a Merkle tree
 * **pubkey :** a public key
