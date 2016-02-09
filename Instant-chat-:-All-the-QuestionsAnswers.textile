@@ -3,3 +3,16 @@
 
 **cgeek:** oui mais il y a du change, donc la clé G2C se retrouve à la fois dans les issuers et les outputs
 donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
+
+
+**------------Computing blocks-------------**
+**Ğaluel:** les 5 zéros ?
+
+**urodelus:**
+   la difficulté en cours = 5 zéros
+   info: Matched 3 zeros 0003C4E1FA64F8CE3BE936751D0D0787AB595DAE with Nonce = 57281 for block#49198
+   ici mon noeud a trouvé un hash avec seulement 3 zéros donc il poursuit les calculs...
+
+**Ğaluel:** Je croyais que la difficulté ne montait que sur les noeuds qui répétaient les solutions.
+
+**inso:** Il y a une difficulté réseau + une difficulté personnalisée
