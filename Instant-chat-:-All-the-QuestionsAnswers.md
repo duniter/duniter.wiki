@@ -28,4 +28,4 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 ----------------
 **kimamila:** Le changement pour les WS permet une plus grande compatibilité ?
 
-**cgeek: ** Oui c'est une implémentation basique sans fioritures, du websocket natif en quelque sorte, compatible avec la majorité des libs.
+**cgeek:** Oui c'est une implémentation basique sans fioritures, du websocket natif en quelque sorte, compatible avec la majorité des libs.
