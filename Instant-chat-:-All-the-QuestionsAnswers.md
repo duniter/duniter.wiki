@@ -24,6 +24,12 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 <br />
 
+**Moul:** Y a t-il des cycles de difficulté puis de facilité à nombre de nœuds constant ? Si oui, pourquoi ? Ça serait pas mieux, que ça soit stable en fonction du nombre de nœuds générateurs et de leurs puissance de calculs respectives ? Tout ceci est fait pour que l’écriture des blocs ne se fasse ni trop vite ni trop lentement. C’est un peu fouilli ce que j’ai dit. La question, je pense, c’est pourquoi la difficulté ne descend pas alors qu’il y a du retard ?
+
+**cgeek:** Parce que la difficulté n'est réévaluée que tous les 20 blocks (c'est un paramètre du protocole).
+
+<br />
+
 **Development**
 ----------------
 **Websocket** <br />
