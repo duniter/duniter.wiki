@@ -9,7 +9,7 @@
 donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 
------------- Computing blocks -------------
+--------- Computing blocks ---------
 
 **Ğaluel:** les 5 zéros ?
 
@@ -21,6 +21,8 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 **Ğaluel:** Je croyais que la difficulté ne montait que sur les noeuds qui répétaient les solutions.
 
 **inso:** Il y a une difficulté réseau + une difficulté personnalisée
+
+<br />
 
 **Development**
 ----------------
