@@ -41,7 +41,8 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 **Development**
 ----------------
-**Websocket** <br />
+-------- Websocket ------------
+<br />
 [1](http://transitiontechs.me/ucpproject/ucpjappix/?page=744&keyword=?#20160127T12:21:12)
 
 **kimamila:** Le changement pour les WS permet une plus grande compatibilité ?
