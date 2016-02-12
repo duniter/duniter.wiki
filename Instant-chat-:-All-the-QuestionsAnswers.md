@@ -11,7 +11,7 @@
 
 <br />
 
------------ Transactions ---------
+----------- Transactions ---------<br />
 1 <br />
 **naivalf27:** sur cette page (http://metab.ucoin.io:9201/tx/history/G2CBgZBPLe6FSFUgpx2Jf1Aqsgta6iib3vmDRA1yLiqU) une transaction (hash: "FB529A8BEDC911E90581050BF3B22AFCA2496A93") est dans le "received" alors que je pense qu'elle devrait être dans le "sent". Est-ce normal ?
 <br />
@@ -19,7 +19,7 @@
 donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 
---------- Computing blocks ---------
+--------- Computing blocks ---------<br />
 1 <br />
 **Ğaluel:** Que signifie les 5 zéros au début d'un condensat ?
 <br />
