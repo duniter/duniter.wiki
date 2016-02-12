@@ -14,28 +14,22 @@
 ----------- Transactions ---------
 
 **naivalf27:** sur cette page (http://metab.ucoin.io:9201/tx/history/G2CBgZBPLe6FSFUgpx2Jf1Aqsgta6iib3vmDRA1yLiqU) une transaction (hash: "FB529A8BEDC911E90581050BF3B22AFCA2496A93") est dans le "received" alors que je pense qu'elle devrait être dans le "sent". Est-ce normal ?
-
 **cgeek:** oui mais il y a du change, donc la clé G2C se retrouve à la fois dans les issuers et les outputs
 donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 
 --------- Computing blocks ---------
 
-**Ğaluel:** les 5 zéros ?
-
-**urodelus:**
-   la difficulté en cours = 5 zéros
+**Ğaluel:** Que signifie les 5 zéros au début d'un condensat ?
+**urodelus:** C'est la difficulté en cours = 5 zéros
    info: Matched 3 zeros 0003C4E1FA64F8CE3BE936751D0D0787AB595DAE with Nonce = 57281 for block#49198
    ici mon noeud a trouvé un hash avec seulement 3 zéros donc il poursuit les calculs...
-
 **Ğaluel:** Je croyais que la difficulté ne montait que sur les noeuds qui répétaient les solutions.
-
 **inso:** Il y a une difficulté réseau + une difficulté personnalisée
 
 <br />
 
 **Moul:** Y a t-il des cycles de difficulté puis de facilité à nombre de nœuds constant ? Si oui, pourquoi ? Ça serait pas mieux, que ça soit stable en fonction du nombre de nœuds générateurs et de leurs puissance de calculs respectives ? Tout ceci est fait pour que l’écriture des blocs ne se fasse ni trop vite ni trop lentement. C’est un peu fouilli ce que j’ai dit. La question, je pense, c’est pourquoi la difficulté ne descend pas alors qu’il y a du retard ?
-
 **cgeek:** Parce que la difficulté n'est réévaluée que tous les 20 blocks (c'est un paramètre du protocole).
 
 <br />
@@ -46,5 +40,4 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 [1](http://transitiontechs.me/ucpproject/ucpjappix/?page=744&keyword=?#20160127T12:21:12)
 
 **kimamila:** Le changement pour les WS permet une plus grande compatibilité ?
-
 **cgeek:** Oui c'est une implémentation basique sans fioritures, du websocket natif en quelque sorte, compatible avec la majorité des libs.
