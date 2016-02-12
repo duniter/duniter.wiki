@@ -4,6 +4,7 @@
 ----------- Document -------------
 <br />
 [1](http://transitiontechs.me/ucpproject/ucpjappix/?page=760)
+<br />
 **naivalf27:** Dans un /wot/certifiers-of , pourquoi certain certifications ont l'attribut "written" à "null" (http://metab.ucoin.io:9201/wot/certifiers-of/Hwe81ooDH23JGDifZ6ytBGrjhGWGnkcGSZnXFWaV9a9a). Par exemple Urodelus sachant qu'il est compté dans le requirements.
 <br />
 **inso:** Il me semble que ça signifie que la certification n'est pas encore dans la blockchain 
