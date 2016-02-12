@@ -1,6 +1,14 @@
 **Protocol**
 --------------
 
+----------- Document -------------
+[1](http://transitiontechs.me/ucpproject/ucpjappix/?page=760)
+**naivalf27:** Dans un certifiers-of pourquoi certain written sont a null (http://metab.ucoin.io:9201/wot/certifiers-of/Hwe81ooDH23JGDifZ6ytBGrjhGWGnkcGSZnXFWaV9a9a). Par exemple Urodelus sachant qu'il est compté dans le requierements
+
+**inso:** Il me semble que ça signifie que la certification n'est pas encore dans la blockchain 
+
+<br />
+
 ----------- Transactions ---------
 
 **naivalf27:** sur cette page (http://metab.ucoin.io:9201/tx/history/G2CBgZBPLe6FSFUgpx2Jf1Aqsgta6iib3vmDRA1yLiqU) une transaction (hash: "FB529A8BEDC911E90581050BF3B22AFCA2496A93") est dans le "received" alors que je pense qu'elle devrait être dans le "sent". Est-ce normal ?
