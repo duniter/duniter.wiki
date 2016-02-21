@@ -11,15 +11,18 @@
 
 <br />
 
------------ Transactions ---------<br />
-source#1 <br />
+----------- Transactions ---------
+<br />
+[source#1](http://transitiontechs.me/ucpproject/ucpjappix/?page=742&keyword=alculs%20re#20160125T15:26:14)
+<br />
 **naivalf27:** sur cette page (http://metab.ucoin.io:9201/tx/history/G2CBgZBPLe6FSFUgpx2Jf1Aqsgta6iib3vmDRA1yLiqU) une transaction (hash: "FB529A8BEDC911E90581050BF3B22AFCA2496A93") est dans le "received" alors que je pense qu'elle devrait être dans le "sent". Est-ce normal ?
 <br />
 **cgeek:** oui mais il y a du change, donc la clé G2C se retrouve à la fois dans les issuers et les outputs
 donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 
---------- Computing blocks ---------<br />
+--------- Computing blocks ---------
+<br />
 [source#1](http://transitiontechs.me/ucpproject/ucpjappix/?page=742&keyword=alculs%20re#20160125T15:26:14) <br />
 **Ğaluel:** Que signifie les 5 zéros au début d'un condensat ?
 <br />
@@ -54,7 +57,6 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 -------- Websocket ------------
 <br />
 [source#1](http://transitiontechs.me/ucpproject/ucpjappix/?page=744&keyword=?#20160127T12:21:12)
-
 **kimamila:** Le changement pour les WS permet une plus grande compatibilité ?
 <br />
 **cgeek:** Oui c'est une implémentation basique sans fioritures, du websocket natif en quelque sorte, compatible avec la majorité des libs.
