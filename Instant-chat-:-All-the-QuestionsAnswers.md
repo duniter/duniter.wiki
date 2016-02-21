@@ -32,7 +32,7 @@ source#1 <br />
 **inso:** Il y a une difficulté réseau + une difficulté personnalisée
 
 <br />
-source#2 <br />
+[source#2](http://transitiontechs.me/ucpproject/ucpjappix/?page=742&keyword=alculs%20re#20160125T15:26:14) <br />
 **Moul:** Y a t-il des cycles de difficulté puis de facilité à nombre de nœuds constant ? Si oui, pourquoi ? Ça serait pas mieux, que ça soit stable en fonction du nombre de nœuds générateurs et de leurs puissance de calculs respectives ? Tout ceci est fait pour que l’écriture des blocs ne se fasse ni trop vite ni trop lentement. C’est un peu fouilli ce que j’ai dit. La question, je pense, c’est pourquoi la difficulté ne descend pas alors qu’il y a du retard ?
 <br />
 **cgeek:** Parce que la difficulté n'est réévaluée que tous les 20 blocks (c'est un paramètre du protocole).
