@@ -48,11 +48,11 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 
 **Un sel/cryptoID :** C'est un paramètre d'entropie (format: chaîne de caractères) donné par l'utilisateur pour générer une graine / trousseau de clés ( publiques et privées ).
 
-**Vapor wallet:** C'est un portefeuille temporaire pour envoyer des transactions.
+**Un "vapor wallet":** C'est un portefeuille temporaire pour envoyer des transactions.
 
-**Brain wallet:** C'est un portefeuille temporaire pour envoyer des transactions. Cela semble similaire au "cold storage", c'est-à-dire, un User_ID et un mot de passe qui sont générés aléatoirement, et mémorisé par l'utilisateur. Un document à imprimer est également inclus permettant de retrouver le portefeuille par la suite.
+**Un "brain wallet":** C'est un portefeuille temporaire pour envoyer des transactions. Cela semble similaire au "cold storage", c'est-à-dire, un User_ID et un mot de passe qui sont générés aléatoirement, et mémorisé par l'utilisateur. Un document à imprimer est également inclus permettant de retrouver le portefeuille par la suite.
 
-**Hard wallet:** C'est un portefeuille temporaire pour envoyer des transactions. Cela comprend un fichier contenant une clé privée.
+**Un "Hard wallet":** C'est un portefeuille temporaire pour envoyer des transactions. Cela comprend un fichier contenant une clé privée.
 
 **Un arbre de "Merkle" :**
  	Schéma / structure de données permettant de lier les documents les uns aux autres.
