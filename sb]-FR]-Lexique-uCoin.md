@@ -60,7 +60,7 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 **une transaction :**
  	Des unités transférées d'une identité à un autre sur le réseau.
 
-**un bloc :** Élément contenant une transaction et ses méta-données, il est inscrit dans le réseau.
+**un bloc :** Élément contenant un document ou plusieurs documents et leurs méta-données, le bloc est inscrit dans le réseau.
 
 **Un "hardship" :** La puissance de calcul pour écrire un bloc concernant un nœud.
 
