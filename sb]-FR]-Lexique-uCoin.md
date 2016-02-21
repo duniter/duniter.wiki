@@ -46,10 +46,15 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 **une clé privée :**
  	Représente et lie une identité à travers une empreinte privée. Permet à l'identité d'authentifier des documents.
 
-**Salt/cryptoID:**
-        Paramètre d'entropie donné par l'utilisateur pour générer une graine / trousseau de clés ( publiques et privées )
+**Sel/Salt/cryptoID:** C'est un paramètre d'entropie donné par l'utilisateur pour générer une graine / trousseau de clés ( publiques et privées ).
 
-**un arbre de "Merkle" :**
+**Vapor wallet:** C'est un portefeuille temporaire pour envoyer des transactions.
+
+**Brain wallet:** C'est un portefeuille temporaire pour envoyer des transactions. similaire au "cold storage", c'est-à-dire, un User_ID et un mot de passe qui sont générés aléatoirement, et mémorisé par l'utilisateur. Un document à imprimer qui permet de retrouver le "wallet" par la suite.
+
+**Hard wallet:** C'est un portefeuille temporaire pour envoyer des transactions. Cela comprend un fichier contenant une clé privée.
+
+**Un arbre de "Merkle" :**
  	Schéma / structure de données permettant de lier les documents les uns aux autres.
 
 **une transaction :**
