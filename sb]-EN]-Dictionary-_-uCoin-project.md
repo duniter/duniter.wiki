@@ -46,7 +46,7 @@
 
 **Vapor wallet:** It is a temporary wallet to send transactions.
 
-**Brain wallet:** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to know the wallet.
+**Brain wallet:** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
 
 **Hard wallet:** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
