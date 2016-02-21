@@ -25,32 +25,31 @@
 **a certifier :**
  	Someone who certifies a self-certification.
  	
-**a certification (document) :**
+**A certification (document) :**
  * Self-certification (doc.) : identity + meta-data + signature
  * Self-revocation (doc.) : identity + meta-data + meta-data_revocation + signature
  * Certification (doc.) : Self-certification_from_an_identity + signature_from_another_identity
 
-**a signature :**
- 	A fingerprint of a document signed by a private key.
+**A signature:** A fingerprint of a document signed by a private key.
 
-**a lookup :**
+**A lookup:**
   Information of an identity on the network.
 
-**A currency :** A money
+**A currency:** A money
 
-**A public key :** Represents and links an identity through a public fingerprint. Allows to see the presence in the network of this identity.
+**A public key:** Represents and links an identity through a public fingerprint. Allows to see the presence in the network of this identity.
 
-**A private key :** Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
+**A private key:** Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
 
-**A Sel/Salt/cryptoID:** Format : String. It is a entropy parameter given by the user to generate a seed of keys / keyring ( public and private ).
+**Un sel (a salt/cryptoID) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys / keyring ( public and private ).
 
-**Vapor wallet:** It is a temporary wallet to send transactions.
+**A "vapor wallet":** It is a temporary wallet to send transactions.
 
-**Brain wallet:** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
+**A "brain wallet":** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
 
-**Hard wallet:** It is a temporary wallet to send transactions. It includes a file containing a private key.
+**A "hard wallet":** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
-**a "Merkle" tree :**
+**A "Merkle" tree :**
  	Scheme / structure of data allowing to link the documents together.
 
 **A leaf :**
