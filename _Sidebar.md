@@ -21,7 +21,7 @@
 * [Instant chat :  Frequently Asked Questions](https://github.com/ucoin-io/ucoin/wiki/Instant-chat-:--Frequently-Asked-Questions)
 
 * [FR - Lexique uCoin](https://github.com/ucoin-io/ucoin/wiki/sb%5D-FR%5D-Lexique-uCoin)
-* [FR - uCoin : Rejoindre une communauté \ Ecrire des blocs](https://github.com/ucoin-io/ucoin/wiki/FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
+* [FR - uCoin : Rejoindre une communauté \ Ecrire des blocs](https://github.com/ucoin-io/ucoin/wiki/sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
 
 * [EN - Dictionary uCoin](https://github.com/ucoin-io/ucoin/wiki/sb%5D-EN%5D-Dictionary-_-uCoin-project)
 * [EN - Structure of the server uCoin](https://github.com/ucoin-io/ucoin/wiki/sb%5D-Structure-uCoin-node-%5Bin-progress%5D)
