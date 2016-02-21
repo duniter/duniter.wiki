@@ -42,7 +42,7 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 **Development**
 ----------------
 
--------- Cryptographie ------------
+-------- Cryptography ------------
 <br />
 [source#1](http://transitiontechs.me/ucpproject/ucpjappix/?page=769)
 <br />
