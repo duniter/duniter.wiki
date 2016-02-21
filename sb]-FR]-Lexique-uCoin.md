@@ -60,14 +60,11 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 **une transaction :**
  	Des unités transférées d'une identité à un autre sur le réseau.
 
-**un bloc :**
- 	Contient une transaction et les méta-données dans le réseau.
+**un bloc :** Élément contenant une transaction et ses méta-données, il est inscrit dans le réseau.
 
-**Un "hardship" :**
- 	La puissance de calcul pour écrire un bloc concernant un nœud.
+**Un "hardship" :** La puissance de calcul pour écrire un bloc concernant un nœud.
 
-**Une "blockchain" :**
- 	Un ensemble de blocs formant le réseau.
+**Une chaîne de blocs ( "blockchain" ) :** Un ensemble de blocs formant le réseau.
 
 --------------------
 
