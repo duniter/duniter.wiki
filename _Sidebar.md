@@ -18,7 +18,7 @@
 
 #### sb contrib' 
 
-* [Instant chat :  Frequently Asked Questions]
+* [Instant chat :  Frequently Asked Questions](https://github.com/ucoin-io/ucoin/wiki/Instant-chat-:--Frequently-Asked-Questions)
 
 * [FR - Lexique uCoin](https://github.com/ucoin-io/ucoin/wiki/FR%5D-Lexique-uCoin)
 * [FR - uCoin : Rejoindre une communauté \ Ecrire des blocs](https://github.com/ucoin-io/ucoin/wiki/FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
