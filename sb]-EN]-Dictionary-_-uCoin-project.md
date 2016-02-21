@@ -55,17 +55,13 @@
 **A leaf :**
  A part of the Merkle tree (= a document).
 
-**a transaction :**
- 	Units transfered from an identity to another one in the network.
+**A transaction :** Transfered units from an identity to another one in the network.
 
-**a block :**
- 	Contains a transaction and their meta-data in the network.
+**A block :** It contains one or many documents and their meta-data in the network.
 
-**hardship :**
- 	The power of computation to write a block concerning a node.
+**"hardship" :** The power of computation to write a block concerning a node.
 
-**A "blockchain" :**
- 	A set of blocks forming the network.
+**A "blockchain" :** A set of linked blocks forming the network.
 
 
 --------------------
