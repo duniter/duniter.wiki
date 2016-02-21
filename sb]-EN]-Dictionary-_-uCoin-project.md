@@ -36,14 +36,19 @@
 **a lookup :**
   Information of an identity on the network.
 
-**a currency :**
- 	one money
+**A currency :** A money
 
-**a public key :**
- 	Represents and links an identity through a public fingerprint. Allows to see the presence in the network of this identity.
+**A public key :** Represents and links an identity through a public fingerprint. Allows to see the presence in the network of this identity.
 
-**a private key :**
- 	Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
+**A private key :** Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
+
+**A Sel/Salt/cryptoID:** Format : String. It is a entropy parameter given by the user to generate a seed of keys / keyring ( public and private ).
+
+**Vapor wallet:** It is a temporary wallet to send transactions.
+
+**Brain wallet:** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and stored by the used. A document to print is also needed to know the wallet.
+
+**Hard wallet:** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
 **a "Merkle" tree :**
  	Scheme / structure of data allowing to link the documents together.
