@@ -46,6 +46,9 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 **une clé privée :**
  	Représente et lie une identité à travers une empreinte privée. Permet à l'identité d'authentifier des documents.
 
+**Salt/cryptoID:**
+        Paramètre d'entropie donné par l'utilisateur pour généré une graine / trousseau de clés ( publiques et privées )
+
 **un arbre de "Merkle" :**
  	Schéma / structure de données permettant de lier les documents les uns aux autres.
 
