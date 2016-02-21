@@ -41,7 +41,7 @@
 
 **A private key:** Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
 
-**Un sel (a salt/cryptoID) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys / keyring ( public and private ).
+**A salt/cryptoID) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys / keyring ( public and private ).
 
 **A "vapor wallet":** It is a temporary wallet to send transactions.
 
