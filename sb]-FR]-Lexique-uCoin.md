@@ -50,7 +50,7 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 
 **Vapor wallet:** C'est un portefeuille temporaire pour envoyer des transactions.
 
-**Brain wallet:** C'est un portefeuille temporaire pour envoyer des transactions. Cela semble similaire au "cold storage", c'est-à-dire, un User_ID et un mot de passe qui sont générés aléatoirement, et mémorisé par l'utilisateur. Un document à imprimer qui permet de retrouver le "wallet" par la suite.
+**Brain wallet:** C'est un portefeuille temporaire pour envoyer des transactions. Cela semble similaire au "cold storage", c'est-à-dire, un User_ID et un mot de passe qui sont générés aléatoirement, et mémorisé par l'utilisateur. Un document à imprimer est également inclus permettant de retrouver le portefeuille par la suite.
 
 **Hard wallet:** C'est un portefeuille temporaire pour envoyer des transactions. Cela comprend un fichier contenant une clé privée.
 
