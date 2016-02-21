@@ -46,6 +46,8 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 <br />
 [source#1](http://transitiontechs.me/ucpproject/ucpjappix/?page=769)
 <br />
+**sb:** Si une personne choisit le même cryptoID et le même mot de passe qu'une autre personne, ça donne la même clé publique , ou alors la crypto utilisée apporte de l'entropie ?
+<br />
 **Moul:** la même CrypotID/Salt et le même mot de passe donnent la même clée publique. Le nom d’utilisateur n’influe pas après avoir essayé.
 
 
