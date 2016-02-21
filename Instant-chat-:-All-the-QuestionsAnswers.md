@@ -20,7 +20,7 @@ donc la clé G2C a envoyé de la monnaie, et s'en est renvoyé une partie.
 
 
 --------- Computing blocks ---------<br />
-source#1 <br />
+[source#1](http://transitiontechs.me/ucpproject/ucpjappix/?page=742&keyword=alculs%20re#20160125T15:26:14) <br />
 **Ğaluel:** Que signifie les 5 zéros au début d'un condensat ?
 <br />
 **urodelus:** C'est la difficulté en cours = 5 zéros
