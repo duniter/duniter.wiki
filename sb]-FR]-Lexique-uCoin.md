@@ -46,7 +46,7 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
 **une clé privée :**
  	Représente et lie une identité à travers une empreinte privée. Permet à l'identité d'authentifier des documents.
 
-**Sel/Salt/cryptoID:** C'est un paramètre d'entropie donné par l'utilisateur pour générer une graine / trousseau de clés ( publiques et privées ).
+**Un sel/cryptoID :** C'est un paramètre d'entropie (format: chaîne de caractères) donné par l'utilisateur pour générer une graine / trousseau de clés ( publiques et privées ).
 
 **Vapor wallet:** C'est un portefeuille temporaire pour envoyer des transactions.
 
