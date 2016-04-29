@@ -38,7 +38,7 @@ Coming soon.
 First of all, run this command to configure your node:
 
 ```bash
-$ ucoind init
+$ duniter init
 ```
 
 You will be asked some questions. If your configuration meets the default, you will only have to answer 1 question about your node's key. Otherwise, you will have more (network, notably). You can find details of this configuration steps in next section, if you need it.
@@ -106,26 +106,26 @@ $ duniter info
 ```
 
 ```
-┌───────────────────┬───────────────────────────────────────────────────────┐
-│ status            │ online                                                │
-│ name              │ ucoin_default                                         │
-│ id                │ 0                                                     │
-│ path              │ /home/cgeek/.ucoin/bin/ucoind                         │
-│ args              │ start --mdb ucoin_default --httplogs                  │
-│ exec cwd          │ /home/cgeek/dev/ucoin                                 │
-│ entire log path   │ /home/cgeek/.config/ucoin/ucoin_default/ucoin.log     │
-│ error log path    │ /home/cgeek/.config/ucoin/ucoin_default/ucoin.err.log │
-│ out log path      │ /home/cgeek/.pm2/logs/ucoin-default-out.log           │
-│ pid path          │ /home/cgeek/.pm2/pids/ucoin-default-0.pid             │
-│ mode              │ fork_mode                                             │
-│ node v8 arguments │ --harmony                                             │
-│ watch & reload    │ ✘                                                     │
-│ interpreter       │ /home/cgeek/.ucoin/node/bin/node                      │
-│ restarts          │ 0                                                     │
-│ unstable restarts │ 0                                                     │
-│ uptime            │ 7s                                                    │
-│ created at        │ 2015-12-10T18:13:15.006Z                              │
-└───────────────────┴───────────────────────────────────────────────────────┘
+┌───────────────────┬───────────────────────────────────────────────────────────┐
+│ status            │ online                                                    │
+│ name              │ duniter_default                                           │
+│ id                │ 0                                                         │
+│ path              │ /home/cgeek/.duniter/bin/ucoind                           │
+│ args              │ start --mdb duniter_default --httplogs                    │
+│ exec cwd          │ /home/cgeek/dev/duniter                                   │
+│ entire log path   │ /home/cgeek/.config/ucoin/duniter_default/duniter.log     │
+│ error log path    │ /home/cgeek/.config/ucoin/duniter_default/duniter.err.log │
+│ out log path      │ /home/cgeek/.pm2/logs/duniter-default-out.log             │
+│ pid path          │ /home/cgeek/.pm2/pids/duniter-default-0.pid               │
+│ mode              │ fork_mode                                                 │
+│ node v8 arguments │ --harmony                                                 │
+│ watch & reload    │ ✘                                                         │
+│ interpreter       │ /home/cgeek/.duniter/node/bin/node                        │
+│ restarts          │ 0                                                         │
+│ unstable restarts │ 0                                                         │
+│ uptime            │ 7s                                                        │
+│ created at        │ 2015-12-10T18:13:15.006Z                                  │
+└───────────────────┴───────────────────────────────────────────────────────────┘
 Revision control metadata
 ┌──────────────────┬──────────────────────────────────────────┐
 │ revision control │ git                                      │
