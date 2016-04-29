@@ -1,6 +1,6 @@
 # Goal of this document
 
-This document is a little guide to install & deploy your own uCoin instance to either:
+This document is a little guide to install & deploy your own Duniter instance to either:
 
 * Participate writing the blockchain (you need to be a member)
 * Have a mirroring node
@@ -9,23 +9,23 @@ This document is a little guide to install & deploy your own uCoin instance to e
 
 ### Automated install
 
-uCoin can be easily installed on most Linux machines (either 32bits or 64bits) using the following command:
+Duniter can be easily installed on most Linux machines (either 32bits or 64bits) using the following command:
 
 ```
-$ curl -kL https://raw.githubusercontent.com/ucoin-io/ucoin/master/install.sh | bash
+$ curl -kL https://raw.githubusercontent.com/duniter/duniter/master/install.sh | bash
 ```
 
 or:
 
 ```
-$ wget -qO- https://raw.githubusercontent.com/ucoin-io/ucoin/master/install.sh | bash
+$ wget -qO- https://raw.githubusercontent.com/duniter/duniter/master/install.sh | bash
 ```
 
 ### Build from sources
-You can [manually build uCoin](https://github.com/ucoin-io/ucoin/wiki/Build-from-sources) if you prefer to have more control on what happens under the hood.
+You can [manually build uCoin](https://github.com/duniter/duniter/wiki/Build-from-sources) if you prefer to have more control on what happens under the hood.
 
 ### YunoHost package
-A [YunoHost](https://yunohost.org/) [package](https://github.com/ucoin-io/ucoin_ynh) install, configure, synchronize and start a uCoin node.
+A [YunoHost](https://yunohost.org/) [package](https://github.com/duniter/duniter_ynh) install, configure, synchronize and start a Duniter node.
 
 ### Docker
 
@@ -46,15 +46,15 @@ You will be asked some questions. If your configuration meets the default, you w
 Once the configuration process is over, you can plug onto an existing blockchain using:
 
 ```bash
-$ ucoind sync metab.ucoin.io 9201
+$ duniter sync twiced.fr 9330
 ```
 
-uCoin will start to synchronize with `metab.ucoin.io`. You will have a waiting screen detailing the progress.
+Duniter will start to synchronize with `twiced.fr`. You will have a waiting screen detailing the progress.
 
 Once sync is over, you just need to start your node to join the network:
 
 ```bash
-$ ucoind start
+$ duniter start
 ```
 
 Your node should then be autonomous and will try to contact other peers if it finds some.
@@ -62,7 +62,7 @@ Your node should then be autonomous and will try to contact other peers if it fi
 You can see what happens under the hood with:
 
 ```bash
-$ ucoind logs
+$ duniter logs
 ```
 
 ### Reconfigure
@@ -70,7 +70,7 @@ $ ucoind logs
 In case you missed something with your network configuration, you may at any moment use:
 
 ```
-$ ucoind wizard network-reconfigure
+$ duniter wizard network-reconfigure
 ```
 
 You will be prompted for each network part that can be configured.
@@ -84,25 +84,25 @@ Your node should now be up! Let's see the basics on how to manage it.
 #### Stop your node
 
 ```bash
-$ ucoind stop
+$ duniter stop
 ```
 
 #### Restart your node
 
 ```bash
-$ ucoind restart
+$ duniter restart
 ```
 
 #### See logs
 
 ```bash
-$ ucoind logs
+$ duniter logs
 ```
 
 #### Wide range of process informations
 
 ```bash
-$ ucoind info
+$ duniter info
 ```
 
 ```
@@ -129,8 +129,8 @@ $ ucoind info
 Revision control metadata
 ┌──────────────────┬──────────────────────────────────────────┐
 │ revision control │ git                                      │
-│ remote url       │ https://github.com/ucoin-io/ucoin.git    │
-│ repository root  │ /home/cgeek/.ucoin                       │
+│ remote url       │ https://github.com/duniter/duniter.git    │
+│ repository root  │ /home/cgeek/.duniter                       │
 │ last update      │ 2015-12-10T18:13:15.104Z                 │
 │ revision         │ 8cf4e5b8ee7791e61d3a6a5b992f09f5875197d9 │
 │ comment          │ Fix: random bug on Travis                │
@@ -143,27 +143,27 @@ Revision control metadata
 At any moment, you can view/change your configuration with:
 
 ```bash
-$ ucoind wizard
+$ duniter wizard
 ```
 
 and then restart your node for parameters to be taken into account:
 
 ```bash
-$ ucoind restart
+$ duniter restart
 ```
 
-However this command will present you any single parameter of uCoin, which you might not want. You can select a subset of parameters with the following commands:
+However this command will present you any single parameter of Duniter, which you might not want. You can select a subset of parameters with the following commands:
 
 #### Basic parameters:
 
 ```bash
-$ ucoind wizard basic
+$ duniter wizard basic
 [?] Key's salt: 631371803
 [?] Key's password: *********
 [?] Network: use automatic configuration? Yes
 [?] Participate writing the blockchain (when member) Yes
 [?] Start computation of a new block if none received since (seconds) 10
-[2015-02-02 12:13:44.021] [DEBUG] ucoind - Configuration saved.
+[2015-02-02 12:13:44.021] [DEBUG] duniter - Configuration saved.
 ```
 
 #### Proof-of-Work parameters
@@ -174,7 +174,7 @@ One thing that may interest you is proof-of-work parameters:
 $ ucoind wizard pow
 [?] Participate writing the blockchain (when member) Yes
 [?] Start computation of a new block if none received since (seconds) 1200
-[2014-11-21 19:15:53.635] [DEBUG] ucoind - Configuration saved.
+[2014-11-21 19:15:53.635] [DEBUG] duniter - Configuration saved.
 ```
 
 Here, if you do not want to participate to the writing of the blockchain, just answer "No" to the first question. Otherwise, you will be asked for a delay to wait before computing next block. I suggest value 1200 here. You can put whatever value you want, this is for computation (CPU) saving purposes. This value is in seconds.
@@ -184,16 +184,16 @@ Here, if you do not want to participate to the writing of the blockchain, just a
 You can limit CPU use with the command:
 
 ```bash
-ucoind config --cpu 0.8
+duniter config --cpu 0.8
 ```
 
 and then restart your node for parameters to be taken into account:
 
 ```bash
-$ ucoind restart
+$ duniter restart
 ```
 
-uCoin will now use 80% of CPU.
+Duniter will now use 80% of CPU.
 
 ## 4. Enjoy!
 
