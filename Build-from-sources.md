@@ -14,7 +14,7 @@ Relaunch your terminal and:
 nvm install 5
 ```
 
-#### Build uCoin
+#### Build Duniter
 ```bash
 $ git clone https://github.com/duniter/duniter
 $ cd duniter
