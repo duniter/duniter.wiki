@@ -25,7 +25,7 @@ $ wget -qO- https://raw.githubusercontent.com/duniter/duniter/master/install.sh 
 You can [manually build Duniter](https://github.com/duniter/duniter/wiki/Build-from-sources) if you prefer to have more control on what happens under the hood.
 
 ### YunoHost package
-A [YunoHost](https://yunohost.org/) [package](https://github.com/duniter/ucoin_ynh) install, configure, synchronize and start a Duniter node.
+A [YunoHost](https://yunohost.org) [package](https://github.com/duniter/duniter_ynh) install, configure, synchronize and start a Duniter node.
 
 ### Docker
 
