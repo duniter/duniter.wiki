@@ -99,45 +99,6 @@ $ duniter restart
 $ duniter logs
 ```
 
-#### Wide range of process informations
-
-```bash
-$ duniter info
-```
-
-```
-┌───────────────────┬───────────────────────────────────────────────────────────┐
-│ status            │ online                                                    │
-│ name              │ duniter_default                                           │
-│ id                │ 0                                                         │
-│ path              │ /home/cgeek/.duniter/bin/ucoind                           │
-│ args              │ start --mdb duniter_default --httplogs                    │
-│ exec cwd          │ /home/cgeek/dev/duniter                                   │
-│ entire log path   │ /home/cgeek/.config/ucoin/duniter_default/duniter.log     │
-│ error log path    │ /home/cgeek/.config/ucoin/duniter_default/duniter.err.log │
-│ out log path      │ /home/cgeek/.pm2/logs/duniter-default-out.log             │
-│ pid path          │ /home/cgeek/.pm2/pids/duniter-default-0.pid               │
-│ mode              │ fork_mode                                                 │
-│ node v8 arguments │ --harmony                                                 │
-│ watch & reload    │ ✘                                                         │
-│ interpreter       │ /home/cgeek/.duniter/node/bin/node                        │
-│ restarts          │ 0                                                         │
-│ unstable restarts │ 0                                                         │
-│ uptime            │ 7s                                                        │
-│ created at        │ 2015-12-10T18:13:15.006Z                                  │
-└───────────────────┴───────────────────────────────────────────────────────────┘
-Revision control metadata
-┌──────────────────┬──────────────────────────────────────────┐
-│ revision control │ git                                      │
-│ remote url       │ https://github.com/duniter/duniter.git    │
-│ repository root  │ /home/cgeek/.duniter                       │
-│ last update      │ 2015-12-10T18:13:15.104Z                 │
-│ revision         │ 8cf4e5b8ee7791e61d3a6a5b992f09f5875197d9 │
-│ comment          │ Fix: random bug on Travis                │
-│ branch           │ HEAD                                     │
-└──────────────────┴──────────────────────────────────────────┘
-```
-
 ### Configuration management
 
 At any moment, you can view/change your configuration with:
