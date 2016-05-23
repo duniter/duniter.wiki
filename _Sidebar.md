@@ -1,7 +1,6 @@
 #### Installation
 
 * [Install Duniter node](https://github.com/duniter/duniter/wiki/Install-Duniter-node)
-* [Build from sources](https://github.com/ucoin-io/ucoin/wiki/Build-from-sources)
 * [Updating Duniter](https://github.com/ucoin-io/ucoin/wiki/Updating-Duniter)
 * [Resync an existing installation](https://github.com/ucoin-io/ucoin/wiki/Resync-an-existing-installation)
 * [Launching a new money](https://github.com/ucoin-io/ucoin/wiki/Launching-a-new-money)
