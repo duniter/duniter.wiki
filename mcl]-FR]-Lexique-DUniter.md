@@ -60,7 +60,8 @@
 **une transaction :**
  	Des unités transférées d'une identité à une autre sur le réseau.
 
-**un bloc JSON ou document JSON :** Élément représentant un document JSON, le document est généré (émis) par un explorateur ou un serveur et est alors inscrit dans le réseau selon les règles communautaires.
+**un bloc JSON ou un document JSON :** 
+C'est un document [JSON](https://fr.wikipedia.org/wiki/JavaScript_Object_Notation), le document est généré (émis) par un explorateur ou un serveur et est alors inscrit dans le réseau selon les règles communautaires.
 
 **Un "hardship" :** La puissance de calcul pour écrire un bloc concernant un nœud.
 
@@ -81,10 +82,14 @@
 * **A.P.I. :** Interface (logicielle) de programmation
 * **WebSocket :** UDP communication , [WebSocket](https://fr.wikipedia.org/wiki/WebSocket)
 * **Node / server :** Un ordinateur traitant, calculant et distribuant les informations émises par les pairs et leurs explorateurs.
+
 --------------
 ------------
+
 * **Endpoint :** Une définition pour se connecter à un nœud du réseau, composée d'un nom de domaine : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+
 -----------
 ----------
+
 * **Get :** Une requête sur le protocole HTTP pour obtenir des informations sur un nœud/serveur spécifique.
 * **Post :** Une requête sur le protocole HTTP  pour envoyer des informations sur le réseau, à travers un nœud/serveur spécifique.
