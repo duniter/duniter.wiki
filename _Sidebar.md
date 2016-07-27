@@ -15,7 +15,7 @@
 * [Dive into the code](https://github.com/duniter/duniter/wiki/Dive-into-the-code)
 * [Duniter File System](https://github.com/duniter/duniter/wiki/uCoin-File-System)
 
-#### mcl some contrib. 
+#### sb some contrib. 
 
 * [Instant chat :  Frequently Asked Questions](https://github.com/duniter/duniter/wiki/Instant-chat-:--Frequently-Asked-Questions)
 
