@@ -43,13 +43,8 @@
 
 **A private key:** Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
 
-**A salt/cryptoID) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys / keyring ( public and private ).
+**A cryptoID·salt) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys · keyring ( public and private ).
 
-**A "vapor wallet":** It is a temporary wallet to send transactions.
-
-**A "brain wallet":** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
-
-**A "hard wallet":** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
 **A "Merkle" tree :**
  	Distributed structure of JSON documents with crypto-fingerprint as address.
@@ -61,14 +56,26 @@
 
 **A block or JSON document :** 
 It represents a JSON document composed of 
-* A fingerprint ( unique address of the JSON document )
+* Version of the protocol of the network of communities
+* A fingerprint ( unique address of the JSON document and generated from the computing of the previously generated documents )
 * The name of the community
 * A nonce for the proof of work, it stabilizes the issuance of blocks (difficulty of computing , you can see the 'hash' term where the value beginning with some zero)
-* A blockchain-time 
+* powMin : Difficulty of computing for servers
+* unitbase : ?
+* The public key of the issuer, member, server of the JSON document
+* A time relative to the blockchain
+* a time
 , etc , and relative information to the request ( certifiers , transactions ).
 
 **"hardship" :** 
 The power of computation to write a block concerning a node.
+
+
+**A "vapor wallet":** It is a temporary wallet to send transactions.
+
+**A "brain wallet":** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
+
+**A "hard wallet":** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
 --------------------
 
