@@ -2,24 +2,25 @@
 
 * [Install Duniter node](https://github.com/duniter/duniter/wiki/Install-Duniter-node)
 * [Updating Duniter](https://github.com/ucoin-io/ucoin/wiki/Updating-Duniter)
-* [Launching a new money](https://github.com/ucoin-io/ucoin/wiki/Launching-a-new-money)
+* [Launching a new community](https://github.com/ucoin-io/ucoin/wiki/Launching-a-new-money)
 
-#### Clients
+#### Explorers
 
-* [Sakia wallet](https://github.com/ucoin-io/sakia/wiki)
-* [Android client](http://www.ucoin.fr/utiliser/ucoinapps-android/)
+* [Cesium explorer](https://github.com/ucoin-io/sakia/wiki)
+* [Sakia exporer](https://github.com/ucoin-io/sakia/wiki)
+* [Android explorer](http://www.ucoin.fr/utiliser/ucoinapps-android/)
 
 #### Developers
 
 * [Dive into the code](https://github.com/duniter/duniter/wiki/Dive-into-the-code)
-* [uCoin File System](https://github.com/duniter/duniter/wiki/uCoin-File-System)
+* [Duniter File System](https://github.com/duniter/duniter/wiki/uCoin-File-System)
 
-#### sb contrib' 
+#### mcl some contrib. 
 
 * [Instant chat :  Frequently Asked Questions](https://github.com/duniter/duniter/wiki/Instant-chat-:--Frequently-Asked-Questions)
 
-* [FR - Lexique uCoin](https://github.com/ucoin-io/ucoin/wiki/sb%5D-FR%5D-Lexique-uCoin)
+* [FR - Lexique Duniter](https://github.com/duniter/duniter/wiki/sb%5D-FR%5D-Lexique-uCoin)
 * [FR - Duniter : Rejoindre une communauté \ Ecrire des blocs](https://github.com/duniter/duniterwiki/sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
 
-* [EN - Dictionary uCoin](https://github.com/ucoin-io/ucoin/wiki/sb%5D-EN%5D-Dictionary-_-uCoin-project)
-* [EN - Structure of the server uCoin](https://github.com/ucoin-io/ucoin/wiki/sb%5D-Structure-uCoin-node-%5Bin-progress%5D)
+* [EN - Dictionary Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-EN%5D-Dictionary-_-uCoin-project)
+* [EN - Structure of the server Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-Structure-uCoin-node-%5Bin-progress%5D)
