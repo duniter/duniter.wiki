@@ -22,5 +22,5 @@
 * [FR - Lexique Duniter](https://github.com/duniter/duniter/wiki/sb%5D-FR%5D-Lexique-uCoin)
 * [FR - Rejoindre une communauté · Ecrire des documents JSON dans la liste de documents](https://github.com/duniter/duniter/wiki/z-sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%C2%B7-%C3%89crire-des-documents-JSON-dans-la-liste-de-documents)
 
-* [EN - Dictionary Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-EN%5D-Dictionary-_-uCoin-project)
+* [EN - Dictionary Duniter](https://github.com/duniter/duniter/wiki/z-%C2%B7-English-%C2%B7-Dictionary-for-the-DUniter-project-(-sb-contributor-))
 * [EN - Structure of the server Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-Structure-uCoin-node-%5Bin-progress%5D)
