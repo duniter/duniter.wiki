@@ -2,35 +2,36 @@
 **A network :** A set of nodes linked together and communicating according to defined protocol.
 
 **A web of trust :**
- 	A network of members who are certified together. They form a web of trust.
+   A network of members who are certified together. They form a web of trust.
 
 **a node :**
-  A server to run an instance of the program.
+  A server to distribute a list of JSON documents.
   
 **an identity :**
- 	Someone registered in the network, through a public key.
+   Someone registered in the network, through a public key.
 
 **A membership :**
   An adhesion to the community.
 
 **a member :**
- 	an identity in the network, certified by the community.
+  An identity in the network, certified by the community.
 
 **a peer :**
- 	an identity in the network, certified by the community. The peer can write blocks in the blockchain.
+  An identity in the network, certified by the community. The peer can write JSON documents in the blockchain.
  
 **an issuer :**
- 	Someone who publishes or writes a specified block in the blockchain.
+   Someone who publishes or writes a specified JSON document in the blockchain.
  
 **a certifier :**
- 	Someone who certifies a self-certification.
+   Someone who certifies a self-certification.
  	
 **A certification (document) :**
- * Self-certification (doc.) : identity + meta-data + signature
- * Self-revocation (doc.) : identity + meta-data + meta-data_revocation + signature
- * Certification (doc.) : Self-certification_from_an_identity + signature_from_another_identity
+ * Self-certification (document) : identity + meta-data + signature
+ * Self-revocation (document) : identity + meta-data + meta-data_revocation + signature
+ * Certification (document) : Self-certification_from_an_identity + signature_from_another_identity
 
-**A signature:** A fingerprint of a document signed by a private key.
+**A signature:** 
+The act to sign of a document with a private key.
 
 **A lookup:**
   Information of an identity on the network.
