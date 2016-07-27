@@ -10,7 +10,7 @@ Multibranch is what allows a node to handle *multiple states of the currency* fo
 
 <img src="http://forum.ucoin.io/uploads/default/original/1X/71e8188eb7b8a97561c2563fd1f6606701d2943e.png" width="308" height="138">
 
-### uCoin database
+### DUniter database
 
 As you may know, uCoin database is now just vanilla files. More precisely JSON files. No relational database (SQLite, MySQL, ...) nor NoSQL databases (MongoDB, CouchDB, ...) out there. This choice of mine was made because uCoin is rather *simple* in its functional aspects (the protocol only manages 4 entities ! Identities, Certifications, Transactions and Memberships). We don't need third party software for this part, and this is an important point if we want uCoin to be easily releasable on a wide range of platforms like GNU/Linux, Mac, Windows, ARM platforms.
 
