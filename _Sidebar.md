@@ -1,8 +1,8 @@
-#### Installation
+#### Installation server
 
 * [Install Duniter node](https://github.com/duniter/duniter/wiki/Install-Duniter-node)
-* [Updating Duniter](https://github.com/ucoin-io/ucoin/wiki/Updating-Duniter)
-* [Launching a new community](https://github.com/ucoin-io/ucoin/wiki/Launching-a-new-money)
+* [Updating Duniter](https://github.com/duniter/duniter/wiki/Updating-Duniter)
+* [Launching a new community](https://github.com/duniter/duniter/wiki/Launching-a-new-money)
 
 #### Explorers
 
