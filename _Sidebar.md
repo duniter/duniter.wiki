@@ -13,14 +13,14 @@
 #### Developers
 
 * [Dive into the code](https://github.com/duniter/duniter/wiki/Dive-into-the-code)
-* [Duniter File System](https://github.com/duniter/duniter/wiki/uCoin-File-System)
+* [DUniter File System](https://github.com/duniter/duniter/wiki/uCoin-File-System)
 
-#### sb some contrib. 
+#### sb some contrib.
 
 * [Frequently Asked Questions _ some questions from the chatroom](https://github.com/duniter/duniter/wiki/Instant-chat-:--Frequently-Asked-Questions)
 
 * [FR - Lexique Duniter](https://github.com/duniter/duniter/wiki/z-%C2%B7-French-%C2%B7-Lexique-DUniter-(-sb-contributor-))
-* [FR - Rejoindre une communauté · Ecrire des documents JSON dans la liste de documents](https://github.com/duniter/duniter/wiki/z-sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%C2%B7-%C3%89crire-des-documents-JSON-dans-la-liste-de-documents)
+* [FR - Rejoindre une communauté · Écrire des documents JSON dans la liste de documents](https://github.com/duniter/duniter/wiki/z-sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%C2%B7-%C3%89crire-des-documents-JSON-dans-la-liste-de-documents)
 
-* [EN - Dictionary Duniter](https://github.com/duniter/duniter/wiki/z-%C2%B7-English-%C2%B7-Dictionary-for-the-DUniter-project-(-sb-contributor-))
-* [EN - Structure of the server Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-Structure-uCoin-node-%5Bin-progress%5D)
+* [EN - Dictionary for the DUniter project](https://github.com/duniter/duniter/wiki/z-%C2%B7-English-%C2%B7-Dictionary-for-the-DUniter-project-(-sb-contributor-))
+* [EN - Structure of the server DUniter](https://github.com/duniter/duniter/wiki/z-%C2%B7-Structure-of-a-DUniter-server-%5Bin-progress%5D-(-sb-contributor-))
