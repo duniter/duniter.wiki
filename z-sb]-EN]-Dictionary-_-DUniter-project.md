@@ -1,40 +1,41 @@
 
-**A network :** A set of nodes linked together and communicating according to defined protocol.
+
+**A "blockchain" :** 
+· a distributed list of JSON documents which are linked by (crypto)-fingerprints.
+
+**A network :** A set of nodes or servers which are linked together by DFT (Distributed Fingerprints Tree/Table) ? and communicating according to the defined rules of the community, each node distributes the list relative to its community.
 
 **A web of trust :**
    A network of members who are certified together. They form a web of trust.
 
-**a node :**
-  A server to distribute a list of JSON documents.
-  
-**an identity :**
-   Someone registered in the network, through a public key.
+**A node :**
+  A server to distribute JSON documents linked list, and computing new JSON document.
+
+**An identity :**
+   Someone registered in the network, identified with an unique public key.
 
 **A membership :**
-  An adhesion to the community.
+  An adhesion to a community.
 
-**a member :**
+**A member :**
   An identity in the network, certified by the community.
-
-**a peer :**
-  An identity in the network, certified by the community. The peer can write JSON documents in the blockchain.
  
-**an issuer :**
-   Someone who publishes or writes a specified JSON document in the blockchain.
+**An issuer :**
+   Someone who publishes or writes a specified JSON document in the linked list.
  
-**a certifier :**
+**A certifier :**
    Someone who certifies a self-certification.
- 	
-**A certification (document) :**
- * Self-certification (document) : identity + meta-data + signature
- * Self-revocation (document) : identity + meta-data + meta-data_revocation + signature
- * Certification (document) : Self-certification_from_an_identity + signature_from_another_identity
+
+**A certification (JSON document) :**
+ * Self-certification (JSON document) : identity + meta-data + signature
+ * Self-revocation (JSON document) : identity + meta-data + meta-data_revocation + signature
+ * Certification (JSON document) : Self-certification_from_an_identity + signature_from_another_identity
 
 **A signature:** 
-The act to sign of a document with a private key.
+   The act to sign of a JSON document with its private key.
 
 **A lookup:**
-  Information of an identity on the network.
+  Information of an identity, or identities on the network.
 
 **A currency:** A money
 
@@ -68,9 +69,6 @@ It represents a JSON document composed of
 
 **"hardship" :** 
 The power of computation to write a block concerning a node.
-
-**A "blockchain" :** 
-· a distributed list of JSON documents which are linked by (crypto)-fingerprints.
 
 --------------------
 
