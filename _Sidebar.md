@@ -6,9 +6,9 @@
 
 #### Explorers
 
-* [Cesium explorer](https://github.com/ucoin-io/sakia/wiki)
-* [Sakia exporer](https://github.com/ucoin-io/sakia/wiki)
-* [Android explorer](http://www.ucoin.fr/utiliser/ucoinapps-android/)
+* [Cesium explorer](https://github.com/duniter/cesium/wiki)
+* [Sakia explorer](https://github.com/duniter/sakia/wiki)
+* [Android explorer](http://www.duniter.fr/utiliser/duniter-android-app/)
 
 #### Developers
 
