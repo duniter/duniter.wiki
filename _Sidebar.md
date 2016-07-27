@@ -17,7 +17,7 @@
 
 #### sb some contrib.
 
-* [Frequently Asked Questions _ some questions from the chatroom](https://github.com/duniter/duniter/wiki/Instant-chat-:--Frequently-Asked-Questions)
+* [Frequently Asked Questions _ some questions from the chatroom](https://github.com/duniter/duniter/wiki/z-%C2%B7-Frequently-Asked-Questions-(from-the-chatroom)-(sb-contributor))
 
 * [FR - Lexique Duniter](https://github.com/duniter/duniter/wiki/z-%C2%B7-French-%C2%B7-Lexique-DUniter-(-sb-contributor-))
 * [FR - Rejoindre une communauté · Écrire des documents JSON dans la liste de documents](https://github.com/duniter/duniter/wiki/z-sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%C2%B7-%C3%89crire-des-documents-JSON-dans-la-liste-de-documents)
