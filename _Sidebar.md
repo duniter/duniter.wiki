@@ -4,11 +4,11 @@
 * [Updating Duniter](https://github.com/duniter/duniter/wiki/Updating-Duniter)
 * [Launching a new community](https://github.com/duniter/duniter/wiki/Launching-a-new-money)
 
-#### Clients
+#### Clients · explorers
 
-* [Cesium browser client · explorer](https://github.com/duniter/cesium/wiki)
-* [Sakia desktop client · explorer](https://github.com/duniter/sakia/wiki)
-* [Android client · explorer](https://github.com/duniter/duniter-android-app)
+* [Cesium browser client](https://github.com/duniter/cesium/wiki)
+* [Sakia desktop client](https://github.com/duniter/sakia/wiki)
+* [Android client](https://github.com/duniter/duniter-android-app)
 
 #### Developers
 
