@@ -5,7 +5,7 @@
 
 
 
-**ucoin/app**
+**Duniter/app**
 
     # -------------------------------------------------------- CONTROLLERS
 
@@ -126,7 +126,7 @@
 
       # -------------------------------------------------------- Binary files
 
-**ucoin/bin/**
+**Duniter/bin/**
 
 		      sha1
 		      ucoind
@@ -134,14 +134,14 @@
 
       # -------------------------------------------------------- Logs files
 
-**ucoin/conf/**
+**Duniter/conf/**
 
 		      logs.json                        ---------- >   Logs of the running program
 
 
       # -------------------------------------------------------- Doc. files
 
-**ucoin/doc/**
+**Duniter/doc/**
 
 		      HTTP_API.md
 		      Protocol.md
@@ -151,20 +151,20 @@
 
       # -------------------------------------------------------- 0ther files
 
-**ucoin/public/**
+**Duniter/public/**
 
 		      favicon.ico
 
       # -------------------------------------------------------- Docker files
 
-**ucoin/share/docker/**
+**Duniter/share/docker/**
 		      run.sh                           ---------- >
 		      setup.sh                         ---------- >
 
 
       # -------------------------------------------------------- TEST
 
-**ucoin/test/**
+**Duniter/test/**
 	    /test/dal/dal.js               ---------- >
 
             /test/data/membership/cat            ---------- >
