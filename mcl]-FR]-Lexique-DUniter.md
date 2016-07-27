@@ -3,28 +3,28 @@
 <br />
 
 **un réseau :**
-ensemble de noeuds reliés entre eux et communiquants selon un protocole défini.
+        Un ensemble de nœuds reliés entre eux et communiquants selon un protocole défini.
 
-**une toile de confiance :**
- 	réseau de membres qui se sont certifiés entre eux. Ils forment une toile de confiance.
+**Une toile de confiance :**
+ 	Un réseau de membres qui se sont certifiés entre eux avec l'outil de confiance DUniter. Ces membres forment une communauté et la toile de confiance.
 
 **un nœud :**
- 	Un serveur pour lancer une instance du programme.
+ 	Un serveur DUniter pour distribuer une liste "chaînée" de documents JSON.
 
 **Une adhésion :**
-  C'est une adhésion à la communauté monétaire.
+  C'est une adhésion à une communauté initiée.
 
-**une identité :**
- 	Une personne enregistrée dans le réseau, à travers une clé publique.
+**Une identité :**
+ 	Une personne enregistrée dans le réseau, identifiée par une clé publique unique, l'identité peut émettre des documents JSON avec l'explorateur.
 
-**un membre :**
- 	Une identité sur le réseau, certifiée par la communauté monétaire.
+**Un membre :**
+ 	Une identité dans le réseau, certifiée par les membres de la communauté, qui peut écrire des documents JSON dans la (blockchain) liste de documents selon les règles communautaires.
 
 **un pair :**
- 	Une identité dans le réseau, certifiée par la communauté monétaire, qui peut écrire des blocs dans la blockchain.
+   Une personne au sein d'un réseau.
 
 **un "publieur" :**
- 	Celui qui publie / écrit un bloc dans la blockchain.
+ 	Celui qui publie ( écrit ) un document JSON dans la (blockchain) liste de documents.
 
 **un "certifieur" :**
  	Celui qui certifie une auto-certification.
@@ -58,29 +58,33 @@ ensemble de noeuds reliés entre eux et communiquants selon un protocole défini
  	Schéma / structure de données permettant de lier les documents les uns aux autres.
 
 **une transaction :**
- 	Des unités transférées d'une identité à un autre sur le réseau.
+ 	Des unités transférées d'une identité à une autre sur le réseau.
 
-**un bloc :** Élément contenant un document ou plusieurs documents et leurs méta-données, le bloc est inscrit dans le réseau.
+**un bloc JSON ou document JSON :** Élément représentant un document JSON, le document est généré (émis) par un explorateur ou un serveur et est alors inscrit dans le réseau selon les règles communautaires.
 
 **Un "hardship" :** La puissance de calcul pour écrire un bloc concernant un nœud.
 
-**Une chaîne de blocs ( "blockchain" ) :** Un ensemble de blocs formant le réseau.
+**Une chaîne de blocs ( "blockchain" ) :** Un arbre ou liste distribué(e) de documents JSON reliés et adressés par des empreintes chiffrées.
 
 --------------------
 
 #### Abréviations :
-* **ud :** un dividende universel
-* **tx :** une transaction
-* **Merkle :** un arbre de Merkle
-* **pubkey :** une clé publique.
-* **B.M.A. :** désigne l'API "Basic Merkled API"
+* **pubkey :** Une **clé publique** unique, c'est un ensemble unique de chiffres et de lettres aléatoirement généré.
+* **Merkle :** **Un arbre de "Merkle"** (nom de l'inventeur) est structuré par des empreintes chiffrées.
+* **ud :** Un **dividende universel** émis périodiquement par le réseau distribué DUniter
+* **tx :** Une **transaction** entre pairs
+* **B.M.A. :** Ce terme désigne l'API **"Basic Merkled API"** ou HTTP API
 
 --------------------
 
-#### Technique :
+#### Partie technique :
 * **A.P.I. :** Interface (logicielle) de programmation
-* **Websocket :** https://fr.wikipedia.org/wiki/WebSocket
-* **Node / server :** un ordinateur traitant les informations du réseau.
+* **WebSocket :** UDP communication , [WebSocket](https://fr.wikipedia.org/wiki/WebSocket)
+* **Node / server :** Un ordinateur traitant, calculant et distribuant les informations émises par les pairs et leurs explorateurs.
+--------------
+------------
+* **Endpoint :** Une définition pour se connecter à un nœud du réseau, composée d'un nom de domaine : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+-----------
+----------
 * **Get :** Une requête sur le protocole HTTP pour obtenir des informations sur un nœud/serveur spécifique.
 * **Post :** Une requête sur le protocole HTTP  pour envoyer des informations sur le réseau, à travers un nœud/serveur spécifique.
-* **Endpoint :** Une définition pour se connecter à un nœud du réseau, composée d'un nom de domaine : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
