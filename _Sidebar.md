@@ -17,10 +17,10 @@
 
 #### sb some contrib. 
 
-* [Instant chat :  Frequently Asked Questions](https://github.com/duniter/duniter/wiki/Instant-chat-:--Frequently-Asked-Questions)
+* [Frequently Asked Questions _ some questions from the chatroom](https://github.com/duniter/duniter/wiki/Instant-chat-:--Frequently-Asked-Questions)
 
 * [FR - Lexique Duniter](https://github.com/duniter/duniter/wiki/sb%5D-FR%5D-Lexique-uCoin)
-* [FR - Duniter : Rejoindre une communauté \ Ecrire des blocs](https://github.com/duniter/duniterwiki/sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
+* [FR - Rejoindre une communauté · Ecrire des documents JSON dans la liste de documents](https://github.com/duniter/duniterwiki/sb%5D-FR-%5D-Rejoindre-une-communaut%C3%A9-%5C-Ecrire-des-blocs)
 
 * [EN - Dictionary Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-EN%5D-Dictionary-_-uCoin-project)
 * [EN - Structure of the server Duniter](https://github.com/ucoin-io/ucoin/wiki/sb%5D-Structure-uCoin-node-%5Bin-progress%5D)
