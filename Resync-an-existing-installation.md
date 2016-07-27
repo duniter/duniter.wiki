@@ -1,4 +1,4 @@
-# First: update your uCoin software!
+# First: update your DUniter software!
 
     $ npm install -g ucoin
 
@@ -87,6 +87,6 @@ For example, if we want the node not to use 100% of CPU power but only 60%, we c
 
     $ ucoind config --cpu 0.6
 
-And then reload parameters by restarting uCoin:
+And then reload parameters by restarting DUniter :
 
     $ pm2 restart ucoind
