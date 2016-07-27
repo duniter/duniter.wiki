@@ -83,8 +83,11 @@ The power of computation to write a block concerning a node.
 * **pubkey :** A public key
 
 * **Merkle :** A Merkle tree
+
 -------
+
 * **B.M.A. :** A Basic Merkled API _ HTTP API
+
 ------
 
 * **ud :** An Universal Dividend
@@ -98,6 +101,7 @@ The power of computation to write a block concerning a node.
 * **Node · server :** A computer distributing a list of JSON documents.
 * **A.P.I. :** Application Programming Interface
 * **Endpoint :** A definition with the domain name to connect to a specific node : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+
 -------
 -----------
 
