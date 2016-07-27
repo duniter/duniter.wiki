@@ -8,7 +8,6 @@
 
 * [Cesium explorer](https://github.com/duniter/cesium/wiki)
 * [Sakia explorer](https://github.com/duniter/sakia/wiki)
-* [mobile only explorer](http://www.duniter.fr/utiliser/duniter-android-app/)
 
 #### Developers
 
