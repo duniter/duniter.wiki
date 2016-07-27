@@ -51,35 +51,51 @@ The act to sign of a document with a private key.
 **A "hard wallet":** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
 **A "Merkle" tree :**
- 	Scheme / structure of data allowing to link the documents together.
+ 	Distributed structure of JSON documents with crypto-fingerprint as address.
 
 **A leaf :**
- A part of the Merkle tree (= a document).
+ A part of the "Merkle" tree (= a distributed list or distributed chain).
 
 **A transaction :** Transfered units from an identity to another one in the network.
 
-**A block :** It contains one or many documents and their meta-data in the network.
+**A block or JSON document :** 
+It represents a JSON document composed of 
+* A fingerprint ( unique address of the JSON document )
+* The name of the community
+* A nonce for the proof of work, it stabilizes the issuance of blocks (difficulty of computing , you can see the 'hash' term where the value beginning with some zero)
+* A blockchain-time 
+, etc , and relative information to the request ( certifiers , transactions ).
 
-**"hardship" :** The power of computation to write a block concerning a node.
+**"hardship" :** 
+The power of computation to write a block concerning a node.
 
-**A "blockchain" :** A set of linked blocks forming the network.
-
+**A "blockchain" :** 
+· a distributed list of JSON documents which are linked by (crypto)-fingerprints.
 
 --------------------
 
 #### Abbreviations :
-* **ud :** an Universal Dividend
-* **tx :** a transaction
-* **Merkle :** a Merkle tree
-* **pubkey :** a public key
-* **B.M.A. :** Basic Merkled API
+* **pubkey :** A public key
+
+* **Merkle :** A Merkle tree
+-------
+* **B.M.A. :** A Basic Merkled API _ HTTP API
+------
+
+* **ud :** An Universal Dividend
+* **tx :** A transaction
+
 
 --------------------
 
 #### Technical :
+* **WebSocket :** [WebSocket](https://en.wikipedia.org/wiki/WebSocket)
+* **Node · server :** A computer distributing a list of JSON documents.
 * **A.P.I. :** Application Programming Interface
-* **Websocket :** https://en.wikipedia.org/wiki/WebSocket
-* **Node / server :** a computer computing the network information.
+* **Endpoint :** A definition with the domain name to connect to a specific node : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+-------
+-----------
+
 * **Get :** Request on the HTTP protocol to get information on the specified node / server.
 * **Post :** Request on the HTTP protocol to send information on the specified node / server, to the network.
-* **Endpoint :** A definition with the domain name to connect to a specific node : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+
