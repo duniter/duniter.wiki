@@ -21,10 +21,14 @@
   An identity in the network, certified by the community.
  
 **An issuer :**
-   Someone who publishes or writes a specified JSON document in the linked list.
+   Someone who publishes ( writes , computes ) a JSON document in the linked ( chained ) list.
  
 **A certifier :**
    Someone who certifies a self-certification.
+
+**Common difficulty :**
+   Difficulty to write a JSON document in the linked ( chained ) list ( = to compute a JSON block in the blockchain ).
+
 
 **A certification (JSON document) :**
  * Self-certification (JSON document) : identity + meta-data + signature
