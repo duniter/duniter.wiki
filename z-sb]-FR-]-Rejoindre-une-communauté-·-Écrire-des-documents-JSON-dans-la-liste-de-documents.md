@@ -15,7 +15,7 @@
 <br />
 ##### Pour écrire des blocs dans le réseau une personne doit :
 
-1) Posséder un serveur en ligne ([type VPS chez OVH](https://www.ovh.com/fr/vps/) ou un serveur personnel) fonctionnant avec le logiciel [uCoin](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node) ( avec la dernière version du logiciel ) <br />
+1) Posséder un serveur en ligne ([type VPS { = VirtualPrivateServer } chez l'opérateur de serveurs OVH](https://www.ovh.com/fr/vps/) ou un serveur personnel) fonctionnant avec le logiciel [DUniter](https://github.com/ucoin-io/ucoin/wiki/Install-uCoin-node) ( avec la dernière version du logiciel ) <br />
 2) Être membre de la communauté monétaire. (Voir le processus d'adhésion plus haut) <br />
-3) Le logiciel (serveur / noeud) du membre écrira des blocs quand c'est à son tour d'écrire, la désignation se fait de manière aléatoire. <br />
+3) Le logiciel (serveur / noeud) du membre écrira des documents JSON ( blocs ) quand c'est à son tour d'écrire, la désignation se fait de manière aléatoire ( pour chaque écriture d'un document JSON par un serveur , la difficulté de celui-ci augmente pour le prochain document JSON à écrire , de façon à distribuer l'écriture ). <br />
 4) Lorsque le logiciel (serveur / noeud) du membre a écrit un bloc dans le réseau, sa puissance de calcul est diminuée automatiquement pour laisser les autres membres la possibilité d'écrire des blocs. <br />
