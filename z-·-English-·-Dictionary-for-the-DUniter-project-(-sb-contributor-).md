@@ -47,7 +47,7 @@
 
 **A private key:** Represents and links an identity through a private fingerprint. Allows to the identity to sign and authenticate documents.
 
-**A cryptoID·salt) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys · keyring ( public and private ).
+**A cryptoID ( or salt ) :** Format : String. It is a entropy parameter given by the user to generate a seed of keys · keyring ( public and private ).
 
 
 **A "Merkle" tree :**
