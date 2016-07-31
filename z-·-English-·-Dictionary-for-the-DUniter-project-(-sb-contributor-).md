@@ -1,7 +1,7 @@
 
 
 **A "blockchain" :** 
-· a distributed list of JSON documents which are linked by (crypto)-fingerprints.
+  A distributed list of JSON documents which are linked by adresses ( = fingerprints ).
 
 **A network :** A set of nodes or servers which are linked together by DFT (Distributed Fingerprints Tree/Table) ? and communicating according to the defined rules of the community, each node distributes the list relative to its community.
 
