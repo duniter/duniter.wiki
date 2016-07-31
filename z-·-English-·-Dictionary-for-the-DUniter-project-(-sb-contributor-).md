@@ -6,7 +6,7 @@
 **A network :** A set of nodes or servers which are linked together by DFT (Distributed Fingerprints Tree/Table) ? and communicating according to the defined rules of the community, each node distributes the list relative to its community.
 
 **A web of trust :**
-   A network of members who are certified together. They form a web of trust.
+   A network of trusted members who are certified together. They form a web of trust.
 
 **A node :**
   A server to distribute JSON documents linked list, and computing new JSON document.
