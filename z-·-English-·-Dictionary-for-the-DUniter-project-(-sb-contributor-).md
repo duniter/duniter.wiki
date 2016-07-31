@@ -65,36 +65,39 @@
 **A JSON document ( or block ) :** 
 - It represents a JSON document composed of :
     * Version of the protocol of the network of communities
-    * A fingerprint ( unique address of the JSON document and generated from the computing of the previously generated documents )
+    * A fingerprint ( unique address of the JSON document and generated from the computing of all the previously generated JSON documents )
     * The name of the community
     * A nonce for the proof of work, it stabilizes the issuance of blocks (difficulty of computing , you can see the 'hash' term where the value beginning with some zero)
-    * powMin : Difficulty of computing for servers
-    * unitbase : ?
-    * The public key of the issuer, member, server of the JSON document
+    * powMin : Difficulty of writting (computing) for computers ( servers )
+    * unitbase : The value of the power of ten to read the Universal dividend ( [which can be a high number](https://forum.duniter.org/t/thought-about-big-numbers/691) ).
+    * The public key of the writer ( = issuer, member ) for this JSON document
     * A time relative to the blockchain
-    * a time
+    * A time
 , etc , and relative information to the request ( certifiers , transactions ).
 
-**"hardship" :** 
-The power of computation to write a block concerning a node.
+**"hardship" :**
+- The power of computation to write a JSON document (block) concerning a computer ( = server, node).
 
 
 **A "vapor wallet":** It is a temporary wallet to send transactions.
 
-**A "brain wallet":** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, a User_ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
+**A "brain wallet":** It is a temporary wallet to send transactions. It seems similar to the "cold storage", that is to say, an User-ID and a password which are randomly generated, and memorized by the user. A document to print is also needed to save the wallet.
 
 **A "hard wallet":** It is a temporary wallet to send transactions. It includes a file containing a private key.
 
 --------------------
 
 #### Abbreviations :
-* **pubkey :** A public key
+* **pubkey :** 
+        - A public key
 
-* **Merkle :** A Merkle tree
+* **Merkle :** 
+        - A Merkle tree
 
 -------
 
-* **B.M.A. :** A Basic Merkled API _ HTTP API
+* **B.M.A. :** 
+           - A Basic Merkled API _ HTTP API
 
 ------
 
@@ -105,10 +108,10 @@ The power of computation to write a block concerning a node.
 --------------------
 
 #### Technical :
-* **WebSocket :** [WebSocket](https://en.wikipedia.org/wiki/WebSocket)
-* **Node · server :** A computer distributing a list of JSON documents.
-* **A.P.I. :** Application Programming Interface
-* **Endpoint :** A definition with the domain name to connect to a specific node : ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
+* **WebSocket :** [WebSocket](https://en.wikipedia.org/wiki/WebSocket) : TCP communication
+* **Node · server :** A computer distributing a list of JSON documents linked by addresses ( crypto-fingerprints ).
+* **A.P.I. :** Application Programming Interface , to read JSON documents of the linked list easily.
+* **Endpoint :** A definition to connect to a specific server (= node) , it is composed of the domain name: ``BASIC_MERKLED_API [DNS] [IPv4] [IPv6] [PORT]``
 
 -------
 -----------
