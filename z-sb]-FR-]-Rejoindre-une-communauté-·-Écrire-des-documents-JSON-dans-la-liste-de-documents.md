@@ -1,6 +1,6 @@
 ##### Pour faire partie d'une communauté monétaire une personne doit :
 
-1) [Télécharger et installer un logiciel client](https://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143).<br />
+1) [Télécharger et installer un explorateur de réseau](https://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143).<br />
 2) Créer une identité sur le réseau, en spécifiant son pseudo, son mot de passe et son "sel" (= cryptoId), ainsi que la communauté à rejoindre.<br />
 3) La personne doit publier son pseudo / uid sur le réseau via la fonction **"Publish UID"**.<br />
 4) La personne doit demander à 3 membres différents dans la communauté MetaBrouzouf de la certifier pour y entrer. Le nombre requis de certifications est définit par les membres fondateurs de la communauté et inscrite dans le réseau.<br />
