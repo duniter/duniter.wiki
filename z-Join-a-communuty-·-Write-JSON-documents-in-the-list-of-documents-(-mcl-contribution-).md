@@ -2,7 +2,7 @@ To be part of a community, a person has to :
 
 1) Download and install an explorer of the network.
 2) Create an identity on a known server of the wanted community, by giving a pseudonym, a password and a cryptoId (= "protection-sentence" , "salt"). <br />
-4) La personne doit publier son pseudonyme ( uid ) sur le réseau via la fonction "Publier son identifiant".
+4) La personne doit publier son pseudonyme ( uid ) sur le réseau via la fonction "Publier son identifiant". <br />
 5) La personne doit demander à un certain nombre de membres différents dans la communauté souhaitée de la certifier pour y entrer, tout en respectant le temps d'adhésion défini. Les règles d'adhésion sont définies par les initiateurs de la communauté et ces règles sont inscrites dans la liste de documents JSON ( notamment dans le tout premier document écrit pour cette liste ).
 6) Une fois les certifications récupérées, la personne fait alors partie de la communauté, pour une certaine durée, selon les règles définies.
 
