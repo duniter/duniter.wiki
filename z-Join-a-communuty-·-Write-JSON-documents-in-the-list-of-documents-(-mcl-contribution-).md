@@ -4,10 +4,10 @@ To be part of a community, a person has to :
 2) Join a known serveur ( domain name and port ) to join a given community. <br />
 3) Create an identity, by specifying a pseudonym, a password and a protection-sentence (= "cryptoId" = "salt")<br />
 4) The person must publish its pseudonym ( uid ) on the network via the functionality "Publish its identifier". <br />
-5) The person must ask to a defined number of different members in the asked community of being certify to enter, all in respecting the defined and required time to join a community. The rules of membership are defined by the initiator of the community and these rules are written in the list of JSON documents ( especially in the first written document  for this list ).
+5) The person must ask to a defined number of different members in the asked community of being certify to enter, all in respecting the defined and required time to join a community. The rules of membership are defined by the initiator of the community and these rules are written in the list of JSON documents ( especially in the first written document  for this list ). <br />
 6) One time the certifications are recuperated, the person is an integral part of the community, for a given certaine duration, according to the defined rules.
 
-7) Before the expiration of the membership is done, the member can again renew his membership via the functionality "Renewal of a membership", thereby the person at the end of a membership will not lose its status of member and the person will continue to benfice of universal dividend ( UD ).
+7) Before the expiration of the membership is done, the member can again renew his membership via the functionality "Renewal of a membership", thereby the person at the end of a membership will not lose its status of member and the person will continue to benfice of universal dividend ( UD ). <br />
 8) If the membership of a person is expired, the person looses its membership status. The person can if wanted to ask new certifications to rejoin a community.
 
 <br />
