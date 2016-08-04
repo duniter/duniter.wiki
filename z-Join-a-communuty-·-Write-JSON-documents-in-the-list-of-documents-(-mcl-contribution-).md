@@ -16,7 +16,7 @@ To be part of a community, a person has to :
 <br />
 ##### To write JSON documents in the list of a community within the community network, a person must :
 
-1) Possess a connected computer to Internet network or to mesh network, by operating the Duniter software ( with the last version of the software )
-2) To be a member of the community. ( See the process of membership upper )
-3) The software ( server ) of the member will write JSON documents when it is its turn to write, the designation is randomly ( for each writing of a JSON document by a server , the difficulty of this one will rise for the next JSON  document to write, in a way to distribute the writing ).
+1) Possess a connected computer to Internet network or to mesh network, by operating the Duniter software ( with the last version of the software ) <br />
+2) To be a member of the community. ( See the process of membership upper ) <br />
+3) The software ( server ) of the member will write JSON documents when it is its turn to write, the designation is randomly ( for each writing of a JSON document by a server , the difficulty of this one will rise for the next JSON  document to write, in a way to distribute the writing ). <br />
 4) When the software ( server) of the member has written a JSON document in the network, its power of computation is diminished automatically to let the other members the possibility to write JSON documents. 
