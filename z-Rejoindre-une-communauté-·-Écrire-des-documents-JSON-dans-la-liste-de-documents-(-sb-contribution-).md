@@ -1,13 +1,13 @@
 ##### Pour faire partie d'une communauté monétaire une personne doit :
 
 1) [Télécharger et installer un explorateur de réseau](https://forum.ucoin.io/t/tutorial-subscribe-to-the-testing-currency/143).<br />
-2) Créer une identité sur le réseau, en spécifiant son pseudo, son mot de passe et son cryptoId (= "phrase de protection" , "sel"), ainsi que la communauté à rejoindre.<br />
-3) La personne doit publier son pseudo / uid sur le réseau via la fonction **"Publish UID"**.<br />
-4) La personne doit demander à 3 membres différents dans la communauté MetaBrouzouf de la certifier pour y entrer. Le nombre requis de certifications est définit par les membres fondateurs de la communauté et inscrite dans le réseau.<br />
-5) Une fois les certifications récoltées, la personne devient membre de la communauté, pour une durée d'un mois concernant la communauté MetaBrouzouf. La durée est définie par les membres fondateurs de la communauté et inscrite de façon permanente dans le réseau. <br /><br />
-
-6) Avant que l'expiration de l'adhésion s'effectue, le membre peut à nouveau renouveler son adhésion via la fonctionnalité **"Renew membership"**, ainsi la personne en fin de d'adhésion ne perdra pas son status de membre et continuera à bénéficier du dividende.<br />
-7) Si l'adhésion d'une personne est expirée, elle perd son status de membre. Elle peut si elle le souhaite demander de nouvelles certifications pour à nouveau rejoindre une communauté.<br /> 
+2) Joindre un serveur connu ( nom de domaine et port serveur ) pour rejoindre une communauté souhaitée. 
+3) Créer une identité, en spécifiant un pseudonyme, un mot de passe et une phrase de protection (= "cryptoId" = "sel")<br />
+4) La personne doit publier son pseudonyme ( uid ) sur le réseau via la fonction **"Publier son identifiant"**.<br />
+5) La personne doit demander à un certain nombre de membres différents dans la communauté souhaitée de la certifier pour y entrer, tout en respectant le temps d'adhésion défini. Les règles d'adhésion sont définies par les initiateurs de la communauté et ces règles sont inscrites dans la liste de documents JSON ( notamment dans le tout premier document écrit pour cette liste ).<br />
+6) Une fois les certifications récupérées, la personne fait alors partie de la communauté, pour une certaine durée,  selon les règles définies.<br /><br />
+7) Avant que l'expiration de l'adhésion s'effectue, le membre peut à nouveau renouveler son adhésion via la fonctionnalité **"Renouvellement d'adhésion"**, ainsi la personne en fin de d'adhésion ne perdra pas son statut de membre et continuera à bénéficier du dividende universel ( DU ).<br />
+8) Si l'adhésion d'une personne est expirée, elle perd son statut de membre. Elle peut si elle le souhaite demander de nouvelles certifications pour à nouveau rejoindre une communauté.<br /> 
 
 <br />
 
