@@ -1,1 +1,0 @@
-Moved to https://github.com/duniter/duniter/wiki/Install-Duniter-node.
