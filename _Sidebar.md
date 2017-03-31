@@ -1,20 +1,3 @@
-#### Installation server
-
-* [Install Duniter node](https://github.com/duniter/duniter/wiki/Install-Duniter-node)
-* [Updating Duniter](https://github.com/duniter/duniter/wiki/Updating-Duniter)
-* [Launching a new community](https://github.com/duniter/duniter/wiki/Launching-a-new-money)
-
-#### Clients · explorers
-
-* [Cesium browser client](https://github.com/duniter/cesium/wiki)
-* [Sakia desktop client](https://github.com/duniter/sakia/wiki)
-* [Android client](https://github.com/duniter/duniter-android-app)
-
-#### Developers
-
-* [Dive into the code](https://github.com/duniter/duniter/wiki/Dive-into-the-code)
-* [DUniter File System](https://github.com/duniter/duniter/wiki/uCoin-File-System)
-
 #### sb some contrib.
 
 * [Frequently Asked Questions _ some questions from the chatroom](https://github.com/duniter/duniter/wiki/z-%C2%B7-Frequently-Asked-Questions-(from-the-chatroom)-(sb-contributor))
