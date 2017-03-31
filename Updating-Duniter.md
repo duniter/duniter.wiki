@@ -1,1 +1,0 @@
-The tutorial has been moved to the [Duniter forum: Update a Duniter node](https://forum.duniter.org/t/update-a-duniter-node/901)
