@@ -1,1 +1,0 @@
-The tutorial has been moved to [Install a Duniter node](https://github.com/duniter/duniter/blob/master/doc/install-a-node.md)
